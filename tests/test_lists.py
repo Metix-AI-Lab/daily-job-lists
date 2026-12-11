@@ -1,0 +1,151 @@
+import csv
+import re
+import tempfile
+import unittest
+from datetime import date
+from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
+
+from joblists import catalog, feeds, refresh, render
+
+
+TODAY = date(2026, 12, 11)
+SRC = feeds.Source("ashby", "example", "Example")
+
+
+def posting(id="a", title="Software Engineer Intern", day="2026-12-11", **changes):
+    values = dict(id=id, title=title, posted=day, url="https://example.com/jobs/" + id,
+                  locations=[("Boston", "US")], description="We can sponsor H-1B visas.")
+    return feeds.Posting(**{**values, **changes})
+
+
+class Classification(unittest.TestCase):
+    def test_stages(self):
+        for title, expected in {"Summer 2027 Software Engineer Intern": "internships", "Graduate Intern": "internships",
+                                "Co-op, Finance": "internships", "Summer Analyst": "internships",
+                                "New Grad Software Engineer": "new-grad", "Mechanical Engineer I": "new-grad",
+                                "Sr. Software Engineer": None, "Junior High School Principal": None,
+                                "Director of Early Careers": None, "Director, Graduate Programs": None,
+                                "Coordinator, Internship Program Experience": None, "Internal Auditor": None}.items():
+            with self.subTest(title=title):
+                self.assertEqual(catalog.stage_of(title), expected)
+
+    def test_title_before_department(self):
+        self.assertEqual(catalog.classify("Product Marketing Intern", "Product"), "marketing")
+        self.assertEqual(catalog.classify("Data Analyst Intern", "Engineering"), "data-analysis")
+        self.assertEqual(catalog.classify("Software Engineering Intern", "Engineering"), "software-engineering")
+        self.assertEqual(catalog.classify("Intern", "Legal"), "legal")
+        self.assertEqual(catalog.classify("Electrical Engineer Intern", "Design"), "engineering")
+        self.assertIsNone(catalog.classify("Summer Intern", "Unassigned"))
+        self.assertEqual(len(catalog.FIELDS), 17)
+
+    def test_geography(self):
+        self.assertEqual(catalog.country_of("Vancouver, BC"), "CA")
+        self.assertEqual(catalog.country_of("London, Ontario, Canada"), "CA")
+        self.assertEqual(catalog.country_of("Burlington, MA"), "US")
+        self.assertIsNone(catalog.country_of("Remote"))
+        self.assertIsNone(catalog.country_of("London, UK"))
+        self.assertIsNone(catalog.country_of("London, CA", "UK"))
+        self.assertIsNone(catalog.country_of("CA", "GB"))
+        self.assertEqual(catalog.work_model("", "Chicago"), "Not stated")
+
+    def test_h1b_evidence(self):
+        cases = {("ashby/example", "software-engineering"): [
+            {"filing_title": "Software Engineer", "decision_date": "2025-05-01",
+             "case_number": "test-case", "evidence_url": "https://example.com/evidence"}]}
+        def result(text, records=cases, today=TODAY, title="Software Engineer"):
+            return catalog.sponsor_evidence(text, "https://example.com/role", SRC.key,
+                                           "software-engineering", title, today, records)
+        self.assertEqual(result("H-1B sponsorship is available.")[0], "Posting mentions H-1B support")
+        self.assertIsNone(result("We cannot offer H-1B sponsorship."))
+        self.assertIsNone(result("H-1B sponsorship is not available for this position."))
+        self.assertIsNone(result("Do you need H-1B sponsorship?", {}))
+        self.assertIsNone(result("US citizenship required."))
+        self.assertIsNone(result(""))
+        self.assertIsNone(result("Build systems.", today=date(2028, 1, 1)))
+        self.assertIsNone(result("Build systems.", title="Engineering Director"))
+        self.assertIn("test-case", result("Build systems.")[0])
+
+
+class Sources(unittest.TestCase):
+    def test_dates_and_links(self):
+        self.assertEqual(feeds.utc_day("2026-12-11T00:30:00+02:00"), "2026-12-10")
+        self.assertEqual(feeds.utc_day("bad"), "")
+        raw = {"id": 2, "title": "Analyst", "updated_at": "2026-12-11T10:00:00Z",
+               "absolute_url": "https://example.com/jobs?gh_jid=12&utm_source=test"}
+        row = feeds.greenhouse(raw)
+        self.assertEqual(row.posted, "")
+        self.assertEqual(row.url, "https://example.com/jobs?gh_jid=12")
+        self.assertEqual(feeds.public_url("javascript:alert(1)"), "")
+        self.assertIsNone(feeds.ashby({"isListed": False}))
+        with self.assertRaises(ValueError):
+            feeds.array({"error": "service unavailable"}, "jobs")
+
+    def test_smart_pages(self):
+        def read(url):
+            params = parse_qs(urlsplit(url).query)
+            if params["country"] == ["ca"]:
+                return {"totalFound": 0, "content": []}
+            offset = int(params["offset"][0])
+            return {"totalFound": 102, "content": [
+                {"id": str(i), "name": "Electrical Intern", "company": {"identifier": "Example"},
+                 "releasedDate": "2026-12-11", "location": {"country": "US", "city": "Boston"}}
+                for i in range(offset, min(offset + 100, 102))]}
+        jobs = feeds.postings(feeds.Source("smartrecruiters", "Example", "Example"), read)
+        self.assertEqual(len(jobs), 102)
+        self.assertEqual(jobs[-1].url, "https://jobs.smartrecruiters.com/Example/101")
+
+
+class Publication(unittest.TestCase):
+    def test_window_dedup_locations_and_navigation(self):
+        items = [posting("new"), posting("edge", day="2026-12-05"), posting("old", day="2026-12-04"),
+                 posting("future", day="2026-12-12"), posting("expired", deadline="2026-12-10"),
+                 posting("foreign", locations=[("Paris", "FR")]), posting("ca", locations=[("Toronto", "CA")]),
+                 posting("both", locations=[("Toronto", "CA"), ("Seattle", "US")]),
+                 posting("same-url", url="https://example.com/jobs/new"),
+                 posting("grad", title="Product Manager, New Grad")]
+        jobs = refresh.rows_for(SRC, items, TODAY, {})
+        self.assertFalse(next(r for r in jobs if r["id"].endswith("/ca"))["evidence"])
+        self.assertEqual(next(r for r in jobs if r["id"].endswith("/both"))["us_location"], "Seattle")
+        current = {SRC.key: {"checked": str(TODAY), "listed": len(items), "jobs": jobs}}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "METHODOLOGY.md").touch()
+            refresh.publish(root, [SRC], current, {}, TODAY)
+            board = root / "internships/software-engineering/README.md"
+            page = board.read_text()
+            self.assertIn("**4** postings in the last 7 days", page)
+            self.assertNotIn("2026-12-04", page)
+            self.assertIn("2026-12-05", page)
+            with (board.parent / "jobs.csv").open() as f:
+                rows = list(csv.DictReader(f))
+            self.assertEqual(len(rows), 5)
+            self.assertTrue(any(r["Date posted (UTC)"] == "2026-12-04" for r in rows))
+            self.assertEqual(len(list(root.glob("*/*/README.md"))), 34)
+            for file in root.rglob("README.md"):
+                for target in re.findall(r"\]\(([^<)#]+)\)", file.read_text()):
+                    if not target.startswith("https://"):
+                        self.assertTrue((file.parent / target).is_file(), (file, target))
+
+    def test_failed_source_and_closures(self):
+        record = {"checked": str(TODAY), "listed": 1, "jobs": []}
+        results = [(str(i), record, "") for i in range(9)] + [("fail", None, "timeout")]
+        previous = {"fail": {**record, "checked": "2026-12-10"}, "0": {**record, "jobs": ["old"]}}
+        current, failures = refresh.merge_results(results, previous, TODAY)
+        self.assertIn("fail", failures)
+        self.assertEqual(current["fail"]["checked"], "2026-12-10")
+        self.assertEqual(current["0"]["jobs"], [])
+        current, _ = refresh.merge_results(results, previous, date(2026, 12, 12))
+        self.assertNotIn("fail", current)
+        with self.assertRaises(RuntimeError):
+            refresh.merge_results([("a", None, "timeout")], previous, TODAY)
+        with self.assertRaises(RuntimeError):
+            refresh.merge_results([("a", {**record, "listed": 0}, "")], previous, TODAY)
+
+    def test_table_escaping(self):
+        self.assertEqual(render.md("A | B [x]"), r"A \| B \[x\]")
+        self.assertEqual(render.safe_cell("=1+1"), "'=1+1")
+
+
+if __name__ == "__main__":
+    unittest.main()
