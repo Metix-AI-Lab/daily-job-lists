@@ -1,15 +1,15 @@
 # Product Management internships
 
-[All job lists](../../README.md) · [All internship fields](../README.md)
+[All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**2026-12-11 UTC** · **0** postings in the last 7 days · 129/129 employer feeds refreshed.
+**0 picks** · Employer publication dates **2026-12-09 to 2026-12-11 UTC** · Up to 3, one per employer.
 
-United States and Canada. Employers identify these roles as internships, co-ops or student placements.
+US and Canada. Open the job title to apply directly with the employer.
 
-[Open the complete CSV (8 listed postings)](jobs.csv) · [Source coverage](../../coverage.md)
+No qualifying picks for these dates. Check back after the next daily refresh.
 
-## Jobs posted 2026-12-05 to 2026-12-11
+[Download these picks as CSV](jobs.csv)
 
-No matching openings in this window.
+[Report a correction](https://github.com/Metix-AI-Lab/daily-job-lists/issues/new)
 
-[Metix AI](https://metix.ai/) · [Report a correction](https://github.com/Metix-AI-Lab/daily-job-lists/issues/new)
+Curated by [Metix AI](https://metix.ai/).

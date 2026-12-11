@@ -1,95 +1,19 @@
 # Engineering & Development new grad jobs
 
-[All job lists](../../README.md) · [All new grad fields](../README.md)
+[All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**2026-12-11 UTC** · **79** postings in the last 7 days · 129/129 employer feeds refreshed.
+**3 picks** · Employer publication dates **2026-12-09 to 2026-12-11 UTC** · Up to 3, one per employer.
 
-United States and Canada. Includes graduate programs and roles labeled entry level, junior or level I. Check the experience requirements on the posting.
+US and Canada. Open the job title to apply directly with the employer.
 
-[Open the complete CSV (384 listed postings)](jobs.csv) · [Source coverage](../../coverage.md)
-
-## Jobs posted 2026-12-05 to 2026-12-11
-
-| Company | Job title | Location | Work model | Date posted |
+| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
-| [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Scientist I (GCMS) - Environment Testing](<https://jobs.smartrecruiters.com/Eurofins/744000166550969>) | South Bend, IN, United States | Not stated | 2026-12-11 |
-| [City and County of San Francisco](<https://careers.smartrecruiters.com/CityAndCountyOfSanFrancisco1>) | [Junior Engineer (Civil) \[5201\] - Citywide (Eligible List ID # C00496)](<https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017357456>) | San Francisco, CA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/CityAndCountyOfSanFrancisco1>) | [Junior Engineer (Electrical) \[5201\] - Citywide - (Eligible List ID # C00497)](<https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017357416>) | San Francisco, CA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/CityAndCountyOfSanFrancisco1>) | [Junior Engineer (Environmental) \[5201\] - Citywide (Eligible List ID # C00498)](<https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017357376>) | San Francisco, CA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/CityAndCountyOfSanFrancisco1>) | [Junior Engineer (Mechanical) \[5201\] - Citywide (Eligible List ID # C00499)](<https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017357336>) | San Francisco, CA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/CityAndCountyOfSanFrancisco1>) | [Junior Engineer (Transportation) \[5201\] - Citywide (Eligible List ID # C00500)](<https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017357296>) | San Francisco, CA, United States | Not stated | 2026-12-10 |
-| [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Laboratory Technician - Environment Testing - Air - 3rd Shift, M-F](<https://jobs.smartrecruiters.com/Eurofins/744000166503629>) | Lancaster, PA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Laboratory Technician - Environment Testing - Wet Chemistry- 1st Shift](<https://jobs.smartrecruiters.com/Eurofins/744000166507049>) | Lancaster, PA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Laboratory Technician I - GC SVOA (M-F 11a-8p shift) Eurofins Environment Testing Southwest - Calscience, Tustin, CA](<https://jobs.smartrecruiters.com/Eurofins/744000166350982>) | Tustin, CA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Laboratory Technician I - GC/GCMS SVOA (M-F, 2pm -11pm) Eurofins Environment Testing Southwest - Calscience, Tustin, CA](<https://jobs.smartrecruiters.com/Eurofins/744000166502727>) | Tustin, CA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Laboratory Technician I - Organic Prep (Multiple Shifts) Eurofins Environment Testing Southwest, Calscience, Tustin, CA](<https://jobs.smartrecruiters.com/Eurofins/744000166350454>) | Tustin, CA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Laboratory Technician l (Full-Time)](<https://jobs.smartrecruiters.com/Eurofins/744000166344127>) | Louisville, KY, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Sample Control Technician - Eurofins Environment Testing Southeast - Pensacola, FL](<https://jobs.smartrecruiters.com/Eurofins/744000166522969>) | Pensacola, FL, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Sample Control Technician - Sample Prep / Splitting (Multiple Shifts) Eurofins Environment Testing Southwest, Calscience, Tustin, CA](<https://jobs.smartrecruiters.com/Eurofins/744000166341997>) | Tustin, CA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Sample Control Technician - Sample Receiving (M-F 1pm-10pm) - Eurofins Environment Testing, Calscience, Tustin, CA](<https://jobs.smartrecruiters.com/Eurofins/744000166347647>) | Tustin, CA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Sample Registration Support Technician (Unpacking) - M-F, 3rd Shift - Environment Testing](<https://jobs.smartrecruiters.com/Eurofins/744000166506709>) | Lancaster, PA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Sample Storage Support Technician (Sample Runner) - 2nd Shift](<https://jobs.smartrecruiters.com/Eurofins/744000166504057>) | Lancaster, PA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Scientist - Entry Level - Training Provided! - 2nd Shift](<https://jobs.smartrecruiters.com/Eurofins/744000166506668>) | Lancaster, PA, United States | Not stated | 2026-12-10 |
-| [Relativity Space](<https://job-boards.greenhouse.io/relativity>) | [Fluids Subassemblies Manufacturing Engineer I](<https://boards.greenhouse.io/relativity/jobs/8981559002?gh_jid=8981559002>) | Long Beach, California, United States | Not stated | 2026-12-10 |
-| [SGS](<https://careers.smartrecruiters.com/SGS>) | [Laboratory Technician, Jr](<https://jobs.smartrecruiters.com/SGS/744000166539638>) | Fruitland, NM, United States | Not stated | 2026-12-10 |
-| [AbbVie](<https://careers.smartrecruiters.com/AbbVie>) | [Maintenance Technician I](<https://jobs.smartrecruiters.com/AbbVie/3743990017349366>) | North Chicago, IL, United States | Not stated | 2026-12-09 |
-| [↳](<https://careers.smartrecruiters.com/AbbVie>) | [Manufacturing Technician I](<https://jobs.smartrecruiters.com/AbbVie/3743990017341766>) | Waco, TX, United States | Not stated | 2026-12-09 |
-| [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Junior Engineer (Construction)](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333381>) | New York City, NY, United States | Not stated | 2026-12-09 |
-| [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [2nd shift Entry Level Associate Scientist - Cell &amp; Molecular Biology](<https://jobs.smartrecruiters.com/Eurofins/744000166308439>) | Lancaster, PA, United States | Not stated | 2026-12-09 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Bioanalytical Scientist - HPLC](<https://jobs.smartrecruiters.com/Eurofins/744000166292279>) | Portage, MI, United States | Not stated | 2026-12-09 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Field Technician - Eurofins Environment Testing - Hanover, Maryland](<https://jobs.smartrecruiters.com/Eurofins/744000166248069>) | Baltimore, MD, United States | Not stated | 2026-12-09 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Field Technician - Eurofins Environment Testing - Hanover, Maryland](<https://jobs.smartrecruiters.com/Eurofins/744000166242494>) | Hanover, MD, United States | Not stated | 2026-12-09 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Instrumentation Technician](<https://jobs.smartrecruiters.com/Eurofins/744000166265826>) | Lancaster, PA, United States | Not stated | 2026-12-09 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Manufacturing Technician - Pharmaceutical Operations](<https://jobs.smartrecruiters.com/Eurofins/744000166268346>) | Groton, CT, United States | Not stated | 2026-12-09 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Pharmaceutical Production Technician](<https://jobs.smartrecruiters.com/Eurofins/744000166276205>) | Groton, CT, United States | Not stated | 2026-12-09 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Scientist - 3rd Shift](<https://jobs.smartrecruiters.com/Eurofins/744000166314569>) | Portage, MI, United States | Not stated | 2026-12-09 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Scientist-Flavor Panelist](<https://jobs.smartrecruiters.com/Eurofins/744000166303299>) | Winston-Salem, NC, United States | Not stated | 2026-12-09 |
-| [Formlabs](<https://job-boards.greenhouse.io/formlabs>) | [Mechanical Engineer - Entry Level](<https://careers.formlabs.com/job/8456705/apply/?gh_jid=8456705>) | Somerville, MA | Not stated | 2026-12-09 |
-| [Relativity Space](<https://job-boards.greenhouse.io/relativity>) | [Manufacturing Engineer I, Integrated Components](<https://boards.greenhouse.io/relativity/jobs/8959218002?gh_jid=8959218002>) | Long Beach, California, United States | Not stated | 2026-12-09 |
-| [SGS](<https://careers.smartrecruiters.com/SGS>) | [Laboratory Technician, Sample Preparation - Mineral Processing (Entry Level position)](<https://jobs.smartrecruiters.com/SGS/744000166268823>) | Burnaby, BC, Canada | Not stated | 2026-12-09 |
-| [Veolia Environnement SA](<https://careers.smartrecruiters.com/VeoliaEnvironnementSA>) | [Field Service Technician (Water Technologies)](<https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166291859>) | Stockton, CA, United States | Remote | 2026-12-09 |
-| [AbbVie](<https://careers.smartrecruiters.com/AbbVie>) | [Scientist I - Automation](<https://jobs.smartrecruiters.com/AbbVie/3743990017319326>) | North Chicago, IL, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/AbbVie>) | [Scientist I - Biocompatibility](<https://jobs.smartrecruiters.com/AbbVie/3743990017297096>) | Branchburg, NJ, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/AbbVie>) | [Scientist I - Chemistry](<https://jobs.smartrecruiters.com/AbbVie/3743990017319646>) | North Chicago, IL, United States | Not stated | 2026-12-08 |
-| [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-Level Civil Engineer](<https://jobs.smartrecruiters.com/AECOM2/744000166055512>) | Glen Allen, VA, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-Level Traffic Engineer](<https://jobs.smartrecruiters.com/AECOM2/744000165991969>) | Birmingham, AL, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-Level Transportation Engineer](<https://jobs.smartrecruiters.com/AECOM2/744000166038799>) | Birmingham, AL, United States | Not stated | 2026-12-08 |
-| [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Bureau of Bridges - Civil Engineer 1](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017301526>) | New York City, NY, United States | Not stated | 2026-12-08 |
-| [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Entry Level Associate Scientist - Biochemistry](<https://jobs.smartrecruiters.com/Eurofins/744000166028152>) | Lancaster, PA, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Environmental Monitoring Microbiology Lab Technician - Entry Level](<https://jobs.smartrecruiters.com/Eurofins/744000166011599>) | Lebanon, IN, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Field Technician - Eurofins Environment Testing - Parsippany NJ](<https://jobs.smartrecruiters.com/Eurofins/744000166053334>) | Parsippany-Troy Hills, NJ, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Laboratory Operations Technician](<https://jobs.smartrecruiters.com/Eurofins/744000166070719>) | Groton, CT, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Laboratory Technician I - Summa Canister Support Services, Eurofins Environment Testing Air Toxics, Folsom, CA](<https://jobs.smartrecruiters.com/Eurofins/744000166063698>) | Folsom, CA, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Laboratory Technician l](<https://jobs.smartrecruiters.com/Eurofins/744000166037749>) | Exeter, NH, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Laboratory Technician l](<https://jobs.smartrecruiters.com/Eurofins/744000166039079>) | North Kingstown, RI, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Laboratory Technician l (On-Call) (Tuesday- Saturday)](<https://jobs.smartrecruiters.com/Eurofins/744000166046217>) | Columbia, MO, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [QC Sample Management Technician - (3rd Shift, Sat-Tues)](<https://jobs.smartrecruiters.com/Eurofins/744000165993489>) | Rensselaer, NY, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Sample Bottle Prep Technician (M-F 11am-7pm) Environment Testing, Parsippany NJ](<https://jobs.smartrecruiters.com/Eurofins/744000166026169>) | Parsippany-Troy Hills, NJ, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Sample Receiving Technician M-F 12pm-9pm, Environment Testing, New Hampshire](<https://jobs.smartrecruiters.com/Eurofins/744000166074229>) | Concord, NH, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Sample Receiving Technician, Eurofins Environment Testing, New Hampshire](<https://jobs.smartrecruiters.com/Eurofins/744000166072939>) | Concord, NH, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Sterile Technician/Medical Housekeeping - Night Shift](<https://jobs.smartrecruiters.com/Eurofins/744000166078259>) | Redmond, WA, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Upstream Process Development Engineer (Entry Level)](<https://jobs.smartrecruiters.com/Eurofins/744000166001759>) | West Point, PA, United States | Not stated | 2026-12-08 |
-| [Relativity Space](<https://job-boards.greenhouse.io/relativity>) | [Infrastructure Engineer I](<https://boards.greenhouse.io/relativity/jobs/8975125002?gh_jid=8975125002>) | Stennis Space Center, Mississippi, United States | Not stated | 2026-12-08 |
-| [Turner &amp; Townsend](<https://careers.smartrecruiters.com/TurnerTownsend>) | [Cost Management Construction Project Analyst – Graduate Development Program](<https://jobs.smartrecruiters.com/TurnerTownsend/744000165999849>) | San Francisco, California, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/TurnerTownsend>) | [Cost Management Construction Project Analyst – Graduate Development Program](<https://jobs.smartrecruiters.com/TurnerTownsend/744000166018739>) | Seattle, Washington, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/TurnerTownsend>) | [Project Management Construction Project Analyst – Graduate Development Program](<https://jobs.smartrecruiters.com/TurnerTownsend/744000166006479>) | San Francisco, California, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/TurnerTownsend>) | [Project Management Construction Project Analyst – Graduate Development Program](<https://jobs.smartrecruiters.com/TurnerTownsend/744000166048947>) | Seattle, Washington, United States | Not stated | 2026-12-08 |
-| [Western Digital](<https://careers.smartrecruiters.com/WesternDigital>) | [Consumer Solutions Quality Engineer](<https://jobs.smartrecruiters.com/WesternDigital/744000166076090>) | Irvine, CA, United States | Not stated | 2026-12-08 |
-| [↳](<https://careers.smartrecruiters.com/WesternDigital>) | [HDD Testing Engineer](<https://jobs.smartrecruiters.com/WesternDigital/744000166076864>) | San Jose, CA, United States | Not stated | 2026-12-08 |
-| [AbbVie](<https://careers.smartrecruiters.com/AbbVie>) | [Manufacturing Technician I](<https://jobs.smartrecruiters.com/AbbVie/3743990017277331>) | Waco, TX, United States | Not stated | 2026-12-07 |
-| [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-Level Opportunities - Hiring Event with AECOM - Coral Gables, FL](<https://jobs.smartrecruiters.com/AECOM2/744000165827931>) | Coral Gables, FL, United States | Not stated | 2026-12-07 |
-| [↳](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-Level Traffic Engineer](<https://jobs.smartrecruiters.com/AECOM2/744000165839619>) | New York, NY, United States | Not stated | 2026-12-07 |
-| [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Associate Materials Scientist](<https://jobs.smartrecruiters.com/Eurofins/744000165799039>) | Groton, CT, United States | Not stated | 2026-12-07 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Associate Scientist – Solid State Characterization](<https://jobs.smartrecruiters.com/Eurofins/744000165799159>) | Groton, CT, United States | Not stated | 2026-12-07 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Clinical Packaging Technician, 2nd Shift (ENTRY LEVEL)](<https://jobs.smartrecruiters.com/Eurofins/744000165836154>) | West Point, PA, United States | Not stated | 2026-12-07 |
-| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Pharmaceutical Manufacturing Technician](<https://jobs.smartrecruiters.com/Eurofins/744000165803319>) | Groton, CT, United States | Not stated | 2026-12-07 |
-| [Formlabs](<https://job-boards.greenhouse.io/formlabs>) | [R+D Reliability/Test Engineer - Entry level](<https://careers.formlabs.com/job/8458136/apply/?gh_jid=8458136>) | Somerville, MA | Not stated | 2026-12-07 |
-| [Ramboll](<https://careers.smartrecruiters.com/Ramboll3>) | [Associate Engineer, Industrial Wastewater](<https://jobs.smartrecruiters.com/Ramboll3/744000165838469>) | Brentwood, Tennessee, , United States | Not stated | 2026-12-07 |
-| [SGS](<https://careers.smartrecruiters.com/SGS>) | [Weigh Room Technician](<https://jobs.smartrecruiters.com/SGS/744000165753825>) | Cochrane, ON, Canada | Not stated | 2026-12-07 |
-| [↳](<https://careers.smartrecruiters.com/SGS>) | [Wet Laboratory Technician](<https://jobs.smartrecruiters.com/SGS/744000165753820>) | Cochrane, ON, Canada | Not stated | 2026-12-07 |
-| [SpaceX](<https://job-boards.greenhouse.io/spacex>) | [New Graduate Engineer, Chemical &amp; Materials - '26/'27 (Starlink/Starmind)](<https://boards.greenhouse.io/spacex/jobs/8931175002?gh_jid=8931175002>) | Bastrop, TX | Not stated | 2026-12-07 |
-| [↳](<https://job-boards.greenhouse.io/spacex>) | [New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind)](<https://boards.greenhouse.io/spacex/jobs/8930370002?gh_jid=8930370002>) | Bastrop, TX | Not stated | 2026-12-07 |
-| [Alarm.com](<https://job-boards.greenhouse.io/alarmcom>) | [Quality Engineer I](<https://job-boards.greenhouse.io/alarmcom/jobs/8973390002>) | Tysons, Virginia | Not stated | 2026-12-05 |
-| [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Junior Patch Management Engineer](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017266936>) | New York, NY, United States | Not stated | 2026-12-05 |
+| 2026-12-11 | [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Scientist I (GCMS) - Environment Testing](<https://jobs.smartrecruiters.com/Eurofins/744000166550969>) | South Bend, IN, United States | USD 20.15 to 27/hour |
+| 2026-12-10 | [Relativity Space](<https://job-boards.greenhouse.io/relativity>) | [Fluids Subassemblies Manufacturing Engineer I](<https://boards.greenhouse.io/relativity/jobs/8981559002?gh_jid=8981559002>) | Long Beach, California, United States | Pay disclosed |
+| 2026-12-10 | [SGS](<https://careers.smartrecruiters.com/SGS>) | [Laboratory Technician, Jr](<https://jobs.smartrecruiters.com/SGS/744000166539638>) | Fruitland, NM, United States | USD 19 to 21/hour |
 
-[Metix AI](https://metix.ai/) · [Report a correction](https://github.com/Metix-AI-Lab/daily-job-lists/issues/new)
+[Download these picks as CSV](jobs.csv)
+
+[Report a correction](https://github.com/Metix-AI-Lab/daily-job-lists/issues/new)
+
+Curated by [Metix AI](https://metix.ai/).

@@ -1,10 +1,10 @@
 # Source coverage
 
-[All job lists](README.md) · [Selection rules](METHODOLOGY.md)
+[Job picks](README.md) · [Selection rules](METHODOLOGY.md)
 
-On 2026-12-11 UTC, 129 of 129 configured employer feeds refreshed. 307 unique early-career postings qualified for the seven-day boards.
+**2026-12-11 UTC** · 129/129 feeds refreshed. The 34 field lists published 16 distinct picks.
 
-A delayed feed can retain its previous UTC day’s records. Each CSV includes the last successful check for each posting. An unavailable feed contributes no older records.
+Only postings verified in today's feed can appear. Coverage includes the total number of openings reported by each employer.
 
 | Employer | ATS | Feed status | Last checked (UTC) | Listings in feed |
 | --- | --- | --- | --- | ---: |
@@ -13,13 +13,13 @@ A delayed feed can retain its previous UTC day’s records. Each CSV includes th
 | [Adyen](<https://job-boards.greenhouse.io/adyen>) | greenhouse | Refreshed | 2026-12-11 | 233 |
 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | smartrecruiters | Refreshed | 2026-12-11 | 2261 |
 | [Affirm](<https://job-boards.greenhouse.io/affirm>) | greenhouse | Refreshed | 2026-12-11 | 219 |
-| [Agoda](<https://job-boards.greenhouse.io/agoda>) | greenhouse | Refreshed | 2026-12-11 | 312 |
+| [Agoda](<https://job-boards.greenhouse.io/agoda>) | greenhouse | Refreshed | 2026-12-11 | 311 |
 | [Alarm.com](<https://job-boards.greenhouse.io/alarmcom>) | greenhouse | Refreshed | 2026-12-11 | 88 |
 | [Anchorage Digital](<https://jobs.lever.co/anchorage>) | lever | Refreshed | 2026-12-11 | 10 |
 | [Anduril Industries](<https://job-boards.greenhouse.io/andurilindustries>) | greenhouse | Refreshed | 2026-12-11 | 2642 |
 | [Anthropic](<https://job-boards.greenhouse.io/anthropic>) | greenhouse | Refreshed | 2026-12-11 | 704 |
 | [Appian](<https://job-boards.greenhouse.io/appian>) | greenhouse | Refreshed | 2026-12-11 | 149 |
-| [Asana](<https://job-boards.greenhouse.io/asana>) | greenhouse | Refreshed | 2026-12-11 | 113 |
+| [Asana](<https://job-boards.greenhouse.io/asana>) | greenhouse | Refreshed | 2026-12-11 | 114 |
 | [Ashby](<https://jobs.ashbyhq.com/ashby>) | ashby | Refreshed | 2026-12-11 | 68 |
 | [Baseten](<https://jobs.ashbyhq.com/baseten>) | ashby | Refreshed | 2026-12-11 | 111 |
 | [Binance](<https://jobs.lever.co/binance>) | lever | Refreshed | 2026-12-11 | 4 |
@@ -38,12 +38,12 @@ A delayed feed can retain its previous UTC day’s records. Each CSV includes th
 | [Cockroach Labs](<https://job-boards.greenhouse.io/cockroachlabs>) | greenhouse | Refreshed | 2026-12-11 | 7 |
 | [Cognition](<https://jobs.ashbyhq.com/cognition>) | ashby | Refreshed | 2026-12-11 | 136 |
 | [Cohere](<https://jobs.ashbyhq.com/cohere>) | ashby | Refreshed | 2026-12-11 | 110 |
-| [Coinbase](<https://job-boards.greenhouse.io/coinbase>) | greenhouse | Refreshed | 2026-12-11 | 251 |
+| [Coinbase](<https://job-boards.greenhouse.io/coinbase>) | greenhouse | Refreshed | 2026-12-11 | 250 |
 | [Consensys](<https://job-boards.greenhouse.io/consensys>) | greenhouse | Refreshed | 2026-12-11 | 10 |
 | [CoreWeave](<https://job-boards.greenhouse.io/coreweave>) | greenhouse | Refreshed | 2026-12-11 | 330 |
 | [Coupang](<https://job-boards.greenhouse.io/coupang>) | greenhouse | Refreshed | 2026-12-11 | 669 |
 | [Coursera](<https://job-boards.greenhouse.io/coursera>) | greenhouse | Refreshed | 2026-12-11 | 45 |
-| [Databricks](<https://job-boards.greenhouse.io/databricks>) | greenhouse | Refreshed | 2026-12-11 | 817 |
+| [Databricks](<https://job-boards.greenhouse.io/databricks>) | greenhouse | Refreshed | 2026-12-11 | 807 |
 | [Datadog](<https://job-boards.greenhouse.io/datadog>) | greenhouse | Refreshed | 2026-12-11 | 396 |
 | [Decagon](<https://jobs.ashbyhq.com/decagon>) | ashby | Refreshed | 2026-12-11 | 89 |
 | [Deepgram](<https://jobs.ashbyhq.com/deepgram>) | ashby | Refreshed | 2026-12-11 | 41 |
@@ -81,12 +81,12 @@ A delayed feed can retain its previous UTC day’s records. Each CSV includes th
 | [Mercury](<https://job-boards.greenhouse.io/mercury>) | greenhouse | Refreshed | 2026-12-11 | 64 |
 | [Mixpanel](<https://job-boards.greenhouse.io/mixpanel>) | greenhouse | Refreshed | 2026-12-11 | 43 |
 | [Modal](<https://jobs.ashbyhq.com/modal>) | ashby | Refreshed | 2026-12-11 | 63 |
-| [MongoDB](<https://job-boards.greenhouse.io/mongodb>) | greenhouse | Refreshed | 2026-12-11 | 443 |
+| [MongoDB](<https://job-boards.greenhouse.io/mongodb>) | greenhouse | Refreshed | 2026-12-11 | 444 |
 | [NBCUniversal](<https://careers.smartrecruiters.com/NBCUniversal3>) | smartrecruiters | Refreshed | 2026-12-11 | 382 |
 | [Notion](<https://jobs.ashbyhq.com/notion>) | ashby | Refreshed | 2026-12-11 | 172 |
 | [Okta](<https://job-boards.greenhouse.io/okta>) | greenhouse | Refreshed | 2026-12-11 | 340 |
 | [OKX](<https://job-boards.greenhouse.io/okx>) | greenhouse | Refreshed | 2026-12-11 | 403 |
-| [OpenAI](<https://jobs.ashbyhq.com/openai>) | ashby | Refreshed | 2026-12-11 | 902 |
+| [OpenAI](<https://jobs.ashbyhq.com/openai>) | ashby | Refreshed | 2026-12-11 | 903 |
 | [PagerDuty](<https://job-boards.greenhouse.io/pagerduty>) | greenhouse | Refreshed | 2026-12-11 | 53 |
 | [Palantir Technologies](<https://jobs.lever.co/palantir>) | lever | Refreshed | 2026-12-11 | 309 |
 | [Pendo](<https://job-boards.greenhouse.io/pendo>) | greenhouse | Refreshed | 2026-12-11 | 21 |
@@ -125,7 +125,7 @@ A delayed feed can retain its previous UTC day’s records. Each CSV includes th
 | [Toast](<https://job-boards.greenhouse.io/toast>) | greenhouse | Refreshed | 2026-12-11 | 279 |
 | [Tower Research Capital](<https://job-boards.greenhouse.io/towerresearchcapital>) | greenhouse | Refreshed | 2026-12-11 | 90 |
 | [Turner &amp; Townsend](<https://careers.smartrecruiters.com/TurnerTownsend>) | smartrecruiters | Refreshed | 2026-12-11 | 1048 |
-| [Twilio](<https://job-boards.greenhouse.io/twilio>) | greenhouse | Refreshed | 2026-12-11 | 110 |
+| [Twilio](<https://job-boards.greenhouse.io/twilio>) | greenhouse | Refreshed | 2026-12-11 | 111 |
 | [Ubisoft](<https://careers.smartrecruiters.com/Ubisoft2>) | smartrecruiters | Refreshed | 2026-12-11 | 103 |
 | [Uncommon Schools](<https://careers.smartrecruiters.com/UncommonSchools>) | smartrecruiters | Refreshed | 2026-12-11 | 124 |
 | [Vanta](<https://jobs.ashbyhq.com/vanta>) | ashby | Refreshed | 2026-12-11 | 50 |
@@ -137,3 +137,5 @@ A delayed feed can retain its previous UTC day’s records. Each CSV includes th
 | [WRITER](<https://jobs.ashbyhq.com/writer>) | ashby | Refreshed | 2026-12-11 | 49 |
 | [Zoox](<https://jobs.lever.co/zoox>) | lever | Refreshed | 2026-12-11 | 253 |
 | [Zscaler](<https://job-boards.greenhouse.io/zscaler>) | greenhouse | Refreshed | 2026-12-11 | 353 |
+
+Curated by [Metix AI](https://metix.ai/).

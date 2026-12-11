@@ -1,40 +1,45 @@
-# New grad jobs
+# New grad picks
 
-[All job lists](../README.md) · [US H-1B jobs](../h1b/README.md)
+[All job lists](../README.md) · [Selection rules](../METHODOLOGY.md)
 
-**2026-12-11 UTC** · **230** postings in the last 7 days · 129/129 employer feeds refreshed.
+**6 picks** · Employer publication dates **2026-12-09 to 2026-12-11 UTC** · Up to 8, one per employer.
 
-| Career field | Jobs this week |
-| --- | ---: |
-| [Software Engineering](https://github.com/Metix-AI-Lab/2026-Software-Engineer-New-Grad) | 3 |
-| [Data Analysis & Science](https://github.com/Metix-AI-Lab/2026-Data-Analysis-New-Grad) | 3 |
-| [Business Analysis](https://github.com/Metix-AI-Lab/2026-Business-Analyst-New-Grad) | 0 |
-| [Management & Operations](https://github.com/Metix-AI-Lab/2026-Management-New-Grad) | 9 |
-| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) | 79 |
-| [Creative & Design](https://github.com/Metix-AI-Lab/2026-Design-New-Grad) | 3 |
-| [Product Management](https://github.com/Metix-AI-Lab/2026-Product-Management-New-Grad) | 0 |
-| [Sales & Business Development](https://github.com/Metix-AI-Lab/2026-Sales-New-Grad) | 32 |
-| [Accounting & Finance](https://github.com/Metix-AI-Lab/2026-Account-New-Grad) | 10 |
-| [Arts & Entertainment](https://github.com/Metix-AI-Lab/2026-Art-New-Grad) | 0 |
-| [Legal & Compliance](https://github.com/Metix-AI-Lab/2026-Legal-New-Grad) | 4 |
-| [Human Resources](https://github.com/Metix-AI-Lab/2026-HR-New-Grad) | 1 |
-| [Public Sector & Government](https://github.com/Metix-AI-Lab/2026-Public-Sector-New-Grad) | 26 |
-| [Education & Training](https://github.com/Metix-AI-Lab/2026-Education-New-Grad) | 33 |
-| [Customer Service & Support](https://github.com/Metix-AI-Lab/2026-Support-New-Grad) | 11 |
-| [Marketing & Communications](https://github.com/Metix-AI-Lab/2026-Marketing-New-Grad) | 10 |
-| [Consulting](https://github.com/Metix-AI-Lab/2026-Consultant-New-Grad) | 6 |
+US and Canada. The table starts with the newest employer publication date.
 
-## Latest openings
-
-| Company | Job title | Location | Work model | Date posted |
+| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
-| [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Scientist I (GCMS) - Environment Testing](<https://jobs.smartrecruiters.com/Eurofins/744000166550969>) | South Bend, IN, United States | Not stated | 2026-12-11 |
-| [Roblox](<https://job-boards.greenhouse.io/roblox>) | [\[2027\] Data Scientist - PhD Early Career - Economy](<https://careers.roblox.com/jobs/8379556?gh_jid=8379556>) | San Mateo, CA, United States | Not stated | 2026-12-11 |
-| [AbbVie](<https://careers.smartrecruiters.com/AbbVie>) | [Hybrid Sales Representative - Migraine](<https://jobs.smartrecruiters.com/AbbVie/3743990017378401>) | Charlotte, NC, United States | Remote | 2026-12-10 |
-| [Bosch Group](<https://careers.smartrecruiters.com/BoschGroup>) | [Warehouse Associate](<https://jobs.smartrecruiters.com/BoschGroup/744000166503309>) | El Paso, TX, United States | Not stated | 2026-12-10 |
-| [Carta](<https://job-boards.greenhouse.io/carta>) | [Junior Paralegal, Compliance](<https://job-boards.greenhouse.io/carta/jobs/8231365003>) | Hamilton, NJ / Seattle,WA | Not stated | 2026-12-10 |
-| [City and County of San Francisco](<https://careers.smartrecruiters.com/CityAndCountyOfSanFrancisco1>) | [Exempt to Permanent - Social Worker (2918) Citywide (170205) – FOR CITY EMPLOYEES ONLY](<https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017370736>) | San Francisco, CA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/CityAndCountyOfSanFrancisco1>) | [Junior Engineer (Civil) \[5201\] - Citywide (Eligible List ID # C00496)](<https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017357456>) | San Francisco, CA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/CityAndCountyOfSanFrancisco1>) | [Junior Engineer (Electrical) \[5201\] - Citywide - (Eligible List ID # C00497)](<https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017357416>) | San Francisco, CA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/CityAndCountyOfSanFrancisco1>) | [Junior Engineer (Environmental) \[5201\] - Citywide (Eligible List ID # C00498)](<https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017357376>) | San Francisco, CA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/CityAndCountyOfSanFrancisco1>) | [Junior Engineer (Mechanical) \[5201\] - Citywide (Eligible List ID # C00499)](<https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017357336>) | San Francisco, CA, United States | Not stated | 2026-12-10 |
+| 2026-12-11 | [Roblox](<https://job-boards.greenhouse.io/roblox>) | [\[2027\] Data Scientist - PhD Early Career - Economy](<https://careers.roblox.com/jobs/8379556?gh_jid=8379556>) | San Mateo, CA, United States | USD 189,580 to 225,810/year · Explicit graduate or early-career opening |
+| 2026-12-11 | [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Scientist I (GCMS) - Environment Testing](<https://jobs.smartrecruiters.com/Eurofins/744000166550969>) | South Bend, IN, United States | USD 20.15 to 27/hour |
+| 2026-12-10 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Junior Public Health Nurse, Bureau of School Health](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017362226>) | Long Island City, NY, United States | Pay disclosed |
+| 2026-12-10 | [NBCUniversal](<https://careers.smartrecruiters.com/NBCUniversal3>) | [Jr. Software Engineer](<https://jobs.smartrecruiters.com/NBCUniversal3/744000166544661>) | Universal City, CALIFORNIA, United States | USD 62,000 to 80,000/year |
+| 2026-12-10 | [Relativity Space](<https://job-boards.greenhouse.io/relativity>) | [Fluids Subassemblies Manufacturing Engineer I](<https://boards.greenhouse.io/relativity/jobs/8981559002?gh_jid=8981559002>) | Long Beach, California, United States | Pay disclosed |
+| 2026-12-10 | [SGS](<https://careers.smartrecruiters.com/SGS>) | [Laboratory Technician, Jr](<https://jobs.smartrecruiters.com/SGS/744000166539638>) | Fruitland, NM, United States | USD 19 to 21/hour |
+
+[Download these picks as CSV](jobs.csv)
+
+<details>
+<summary>Browse all 17 career fields</summary>
+
+| Career field | Picks in field |
+| --- | --- |
+| [Software Engineering](https://github.com/Metix-AI-Lab/2026-Software-Engineer-New-Grad) | 1 |
+| [Data Analysis & Science](https://github.com/Metix-AI-Lab/2026-Data-Analysis-New-Grad) | 1 |
+| [Business Analysis](https://github.com/Metix-AI-Lab/2026-Business-Analyst-New-Grad) | 0 |
+| [Management & Operations](https://github.com/Metix-AI-Lab/2026-Management-New-Grad) | 0 |
+| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) | 3 |
+| [Creative & Design](https://github.com/Metix-AI-Lab/2026-Design-New-Grad) | 1 |
+| [Product Management](https://github.com/Metix-AI-Lab/2026-Product-Management-New-Grad) | 0 |
+| [Sales & Business Development](https://github.com/Metix-AI-Lab/2026-Sales-New-Grad) | 0 |
+| [Accounting & Finance](https://github.com/Metix-AI-Lab/2026-Account-New-Grad) | 0 |
+| [Arts & Entertainment](https://github.com/Metix-AI-Lab/2026-Art-New-Grad) | 0 |
+| [Legal & Compliance](https://github.com/Metix-AI-Lab/2026-Legal-New-Grad) | 0 |
+| [Human Resources](https://github.com/Metix-AI-Lab/2026-HR-New-Grad) | 0 |
+| [Public Sector & Government](https://github.com/Metix-AI-Lab/2026-Public-Sector-New-Grad) | 1 |
+| [Education & Training](https://github.com/Metix-AI-Lab/2026-Education-New-Grad) | 0 |
+| [Customer Service & Support](https://github.com/Metix-AI-Lab/2026-Support-New-Grad) | 0 |
+| [Marketing & Communications](https://github.com/Metix-AI-Lab/2026-Marketing-New-Grad) | 0 |
+| [Consulting](https://github.com/Metix-AI-Lab/2026-Consultant-New-Grad) | 0 |
+
+</details>
+
+Curated by [Metix AI](https://metix.ai/).
