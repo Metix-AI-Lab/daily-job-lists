@@ -12,7 +12,7 @@ United States and Canada. Employers identify these roles as internships, co-ops 
 
 | Company | Job title | Location | Work model | Date posted |
 | --- | --- | --- | --- | --- |
-| [Asana](<https://job-boards.greenhouse.io/asana>) | [Software Engineer Intern](<https://www.asana.com/jobs/apply/8443370?gh_jid=8443370>) | Vancouver, BC | Not stated | 2026-12-10 |
+| [Asana](<https://job-boards.greenhouse.io/asana>) | [Software Engineer Intern](<https://job-boards.greenhouse.io/embed/job_app?for=asana&token=8443370>) | Vancouver, BC | Not stated | 2026-12-10 |
 | [Bosch Group](<https://careers.smartrecruiters.com/BoschGroup>) | [A.I. Integration Intern](<https://jobs.smartrecruiters.com/BoschGroup/744000166533729>) | Albion, IN, United States | Not stated | 2026-12-10 |
 | [Bosch Group](<https://careers.smartrecruiters.com/BoschGroup>) | [Scalable Firmware Update Systems Intern](<https://jobs.smartrecruiters.com/BoschGroup/744000166268159>) | Pittsburgh, PA, United States | Not stated | 2026-12-09 |
 | [Mercury](<https://job-boards.greenhouse.io/mercury>) | [Software Engineering Intern - Summer 2027](<https://job-boards.greenhouse.io/mercury/jobs/6284031004>) | New York, NY / San Francisco, CA | Not stated | 2026-12-08 |

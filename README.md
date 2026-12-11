@@ -42,7 +42,7 @@ The complete tables contain **1,784** internship and entry-level postings, inclu
 | [↳](<https://careers.smartrecruiters.com/AECOM2>) | [Engineering Intern](<https://jobs.smartrecruiters.com/AECOM2/744000166525569>) | Houston, TX, United States | Not stated | 2026-12-10 |
 | [↳](<https://careers.smartrecruiters.com/AECOM2>) | [Environmental Science Intern](<https://jobs.smartrecruiters.com/AECOM2/744000166534258>) | Mississauga, ON, Canada | Not stated | 2026-12-10 |
 | [↳](<https://careers.smartrecruiters.com/AECOM2>) | [Structural Dam Safety Engineer Intern](<https://jobs.smartrecruiters.com/AECOM2/744000166486219>) | Germantown, MD, United States | Not stated | 2026-12-10 |
-| [Asana](<https://job-boards.greenhouse.io/asana>) | [Software Engineer Intern](<https://www.asana.com/jobs/apply/8443370?gh_jid=8443370>) | Vancouver, BC | Not stated | 2026-12-10 |
+| [Asana](<https://job-boards.greenhouse.io/asana>) | [Software Engineer Intern](<https://job-boards.greenhouse.io/embed/job_app?for=asana&token=8443370>) | Vancouver, BC | Not stated | 2026-12-10 |
 | [Bosch Group](<https://careers.smartrecruiters.com/BoschGroup>) | [A.I. Integration Intern](<https://jobs.smartrecruiters.com/BoschGroup/744000166533729>) | Albion, IN, United States | Not stated | 2026-12-10 |
 
 [Source coverage (129/129 feeds refreshed)](coverage.md) · [How listings are selected](METHODOLOGY.md) · [Report a correction](https://github.com/Metix-AI-Lab/daily-job-lists/issues/new) · [Metix AI](https://metix.ai/)
