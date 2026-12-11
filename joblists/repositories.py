@@ -64,7 +64,8 @@ def publish(source, output, repository):
     page = portable_markdown((folder / "README.md").read_text(encoding="utf-8"), directory)
     data = (folder / "jobs.csv").read_text(encoding="utf-8")
     header = data.partition("\n")[0].split(",")
-    if not page.startswith("# ") or header[:2] != ["Company", "Job title"] or "Why selected" not in header:
+    if (not page.startswith("# ") or "[Metix AI](https://metix.ai/)" not in page
+            or header[:2] != ["Company", "Job title"] or not {"Why selected", "Publisher URL"}.issubset(header)):
         raise ValueError("Upstream job page or CSV is incomplete")
     output.mkdir(parents=True, exist_ok=True)
     (output / "README.md").write_text(page, encoding="utf-8")
