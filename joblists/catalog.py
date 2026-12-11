@@ -46,7 +46,7 @@ TITLE_RULES = [(key, words(pattern)) for key, pattern in [
     ("arts-entertainment", r"animation|animator|artist|music|broadcast(?:ing)?|film|cinema|television|entertainment|theat(?:re|er)|editorial|video produc(?:er|tion)|post[- ]production|newsroom|journalis(?:m|t)|visual effects|game produc(?:er|tion)"),
     ("engineering", r"(?:mechanical|civil|chemical|aerospace|electrical|electronics|hardware|industrial|manufacturing|systems safety|structural|process|environmental|power|thermal|materials|quality|optical|geotechnical|transportation|water|geology|geological|test|construction|field|automation|verification) engineer(?:ing)?|design verification|architecture intern|architectural|construction|mechatronics"),
     ("design", r"design(?:er|ers)?|UX|UI|user experience|user interface|user research|graphic artist|creative director|art director|creative services|illustrat(?:or|ion)"),
-    ("software-engineering", r"software|developers?|development engineer|frontend|front[- ]end|backend|back[- ]end|full[- ]?stack|machine learning|ML engineer|AI engineer|artificial intelligence|computer science|cybersecurity|security engineer|DevOps|SRE|site reliability|cloud engineer|embedded|firmware|mobile engineer|infrastructure engineer|platform engineer|distributed systems|technical staff|programmer|SWE"),
+    ("software-engineering", r"software|developers?|development engineer|frontend|front[- ]end|backend|back[- ]end|full[- ]?stack|machine learning|ML engineer|A\.?I\.? (?:engineer|integration)|artificial intelligence|computer science|cybersecurity|security engineer|DevOps|SRE|site reliability|cloud engineer|embedded|firmware|mobile engineer|infrastructure engineer|platform engineer|distributed systems|technical staff|programmer|SWE"),
     ("engineering", r"engineers?|engineering|R&D|architects?|technician|survey(?:or|ing)|scientist"),
     ("management", r"management|operations?|supply chain|logistics|project manage(?:r|ment)|program manage(?:r|ment)|strategy|procurement|executive"),
 ]]
@@ -81,7 +81,11 @@ def stage_of(title, employment="", level=""):
         return "internships"
     if SENIOR.search(title):
         return None
-    if GRAD.search(title) or level.lower().replace("-", " ") in {"entry level", "entrylevel"}:
+    if GRAD.search(title) and not words(r"junior (?:high|varsity)").search(title):
+        return "new-grad"
+    if words(r"manager|supervisor|superintendent|controller|dean|headmaster").search(title):
+        return None
+    if level.lower().replace("-", " ") in {"entry level", "entrylevel"}:
         return "new-grad"
     return None
 
@@ -104,8 +108,9 @@ STATES = "AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI M
 PROVINCES = "AB BC MB NB NL NS NT NU ON PE QC SK YT".split()
 US_REGIONS = words(r"California|New York|Massachusetts|Illinois|Colorado|Texas|Washington DC|Virginia|Arizona|Michigan|Florida|Pennsylvania|Maryland|Minnesota|Wisconsin|Georgia, US|North Carolina|New Jersey|Oregon|Utah|Ohio")
 CA_REGIONS = words(r"Ontario|Québec|Quebec|British Columbia|Alberta|Manitoba|Saskatchewan|New Brunswick|Nova Scotia|Yukon|Nunavut")
-US_CITIES = words(r"San Francisco|New York City|NYC|San Jose|Seattle|Boston|Austin|Palo Alto|Mountain View|Los Angeles|Redwood City|Chicago|San Diego|Washington,? D\.?C")
+US_CITIES = words(r"San Francisco|South San Francisco|New York City|NYC|SSF|SEA|San Jose|Seattle|Boston|Austin|Palo Alto|Mountain View|Los Angeles|Redwood City|Chicago|San Diego|Washington,? D\.?C")
 CA_CITIES = words(r"Toronto|Montr[ée]al|Vancouver|Ottawa|Waterloo|Calgary")
+FOREIGN = words(r"UK|United Kingdom|England|Ireland|Germany|France|Australia|Singapore|India|Mexico|Brazil|Japan|Netherlands|London|Dublin|Berlin|Paris|Sydney|Amsterdam")
 
 
 def country_of(label, country=""):
@@ -126,6 +131,33 @@ def country_of(label, country=""):
     if US_CITIES.fullmatch(label.strip()):
         return "US"
     return None
+
+
+def locations_for(label, stated_country=""):
+    if stated_country:
+        country = country_of(label, stated_country)
+        return [(label or {"US": "United States", "CA": "Canada"}[country], country)] if country else []
+    places = []
+    for part in re.split(r"\s*[;|•]\s*|\s+/\s+|\s+or\s+", label, flags=re.I):
+        part = part.strip()
+        # Some feeds put several countries in one comma-separated string. Keep
+        # each city's state/country suffix, then test each resulting place.
+        candidates = [part]
+        if "," in part and (CA_CITIES.search(part) or CA_MARKER.search(part) or FOREIGN.search(part)):
+            candidates = []
+            for piece in (token.strip() for token in part.split(",")):
+                suffix = (piece in STATES + PROVINCES or US_MARKER.fullmatch(piece) or CA_MARKER.fullmatch(piece)
+                          or CA_REGIONS.fullmatch(piece) or FOREIGN.fullmatch(piece) and
+                          piece.lower() in {"uk","united kingdom","england","ireland","germany","france","australia","india","mexico","brazil","japan","netherlands"})
+                if candidates and suffix:
+                    candidates[-1] += ", " + piece
+                else:
+                    candidates.append(piece)
+        for candidate in candidates:
+            country = country_of(candidate)
+            if country:
+                places.append((candidate, country))
+    return places
 
 
 def work_model(stated, location):

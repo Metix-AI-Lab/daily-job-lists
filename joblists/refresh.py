@@ -1,7 +1,6 @@
 """Run with python -m joblists.refresh from the repository root."""
 import csv
 import json
-import re
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
@@ -23,11 +22,7 @@ def rows_for(source, postings, today, cases):
             continue
         places = []
         for label, stated_country in job.locations:
-            parts = [label] if stated_country else re.split(r"\s*[;|]\s*|\s+/\s+", label)
-            for place in parts:
-                country = catalog.country_of(place, stated_country)
-                if country:
-                    places.append((place or ("United States" if country == "US" else "Canada"), country))
+            places.extend(catalog.locations_for(label, stated_country))
         if not places:
             continue
         stage = catalog.stage_of(job.title, job.employment, job.level)

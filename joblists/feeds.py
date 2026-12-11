@@ -4,7 +4,7 @@ import html
 import json
 import re
 import time
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from datetime import datetime, timezone
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, quote, urlencode, urlsplit, urlunsplit
@@ -147,7 +147,7 @@ def fetch_json(url):
                 raise
             retry = exc.headers.get("Retry-After", "")
             delay = min(int(retry), 30) if retry.isdigit() else 2 ** (attempt + 1)
-        except (TimeoutError, URLError, OSError) as exc:
+        except (TimeoutError, URLError, OSError):
             if attempt == 2:
                 raise
             delay = 2 ** (attempt + 1)
