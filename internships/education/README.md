@@ -2,7 +2,7 @@
 
 [All job lists](../../README.md) · [All internships fields](../README.md)
 
-**2026-12-11 UTC** · **0** postings in the last 7 days · 119/119 employer feeds refreshed.
+**2026-12-11 UTC** · **0** postings in the last 7 days · 129/129 employer feeds refreshed.
 
 United States and Canada. Employers identify these roles as internships, co-ops or student placements.
 

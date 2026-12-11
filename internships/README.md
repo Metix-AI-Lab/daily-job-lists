@@ -2,27 +2,27 @@
 
 [All job lists](../README.md) · [US H-1B jobs](../h1b/README.md)
 
-**2026-12-11 UTC** · **44** postings in the last 7 days · 119/119 employer feeds refreshed.
+**2026-12-11 UTC** · **77** postings in the last 7 days · 129/129 employer feeds refreshed.
 
 | Career field | Jobs this week |
 | --- | ---: |
-| [Software Engineering](software-engineering/README.md) | 5 |
+| [Software Engineering](software-engineering/README.md) | 7 |
 | [Data Analysis & Science](data-analysis/README.md) | 0 |
-| [Business Analysis](business-analysis/README.md) | 0 |
-| [Management & Operations](management/README.md) | 4 |
-| [Engineering & Development](engineering/README.md) | 14 |
-| [Creative & Design](design/README.md) | 7 |
+| [Business Analysis](business-analysis/README.md) | 1 |
+| [Management & Operations](management/README.md) | 6 |
+| [Engineering & Development](engineering/README.md) | 26 |
+| [Creative & Design](design/README.md) | 11 |
 | [Product Management](product-management/README.md) | 0 |
-| [Sales & Business Development](sales/README.md) | 0 |
-| [Accounting & Finance](accounting-finance/README.md) | 2 |
+| [Sales & Business Development](sales/README.md) | 1 |
+| [Accounting & Finance](accounting-finance/README.md) | 5 |
 | [Arts & Entertainment](arts-entertainment/README.md) | 1 |
-| [Legal & Compliance](legal/README.md) | 0 |
-| [Human Resources](human-resources/README.md) | 4 |
-| [Public Sector & Government](public-sector/README.md) | 4 |
+| [Legal & Compliance](legal/README.md) | 1 |
+| [Human Resources](human-resources/README.md) | 6 |
+| [Public Sector & Government](public-sector/README.md) | 7 |
 | [Education & Training](education/README.md) | 0 |
-| [Customer Service & Support](support/README.md) | 0 |
+| [Customer Service & Support](support/README.md) | 1 |
 | [Marketing & Communications](marketing/README.md) | 2 |
-| [Consulting](consulting/README.md) | 1 |
+| [Consulting](consulting/README.md) | 2 |
 
 ## Latest openings
 
