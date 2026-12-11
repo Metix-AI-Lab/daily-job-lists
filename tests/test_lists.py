@@ -6,7 +6,7 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
-from joblists import catalog, curation, feeds, refresh, render
+from joblists import brand, catalog, curation, feeds, refresh, render
 
 
 TODAY = date(2026, 12, 11)
@@ -159,7 +159,9 @@ class Publication(unittest.TestCase):
             self.assertEqual(len({r["Company"] for r in rows}), len(rows))
             self.assertEqual(len(list(root.glob("*/*/README.md"))), 34)
             for file in [*(root.rglob("README.md")), root / "coverage.md"]:
-                self.assertEqual(file.read_text().count("[Metix AI](https://metix.ai/)"), 1, file)
+                page = file.read_text()
+                self.assertEqual(page.count("[Metix AI](https://metix.ai/)"), 1, file)
+                self.assertEqual(page.count(brand.WORDMARK), 1, file)
             self.assertTrue(all(r["Publisher URL"] == "https://metix.ai/" for r in rows))
             for file in root.rglob("README.md"):
                 for target in re.findall(r"\]\(([^<)#]+)\)", file.read_text()):

@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from joblists import catalog, repositories as repos
+from joblists import brand, catalog, repositories as repos
 
 
 class PublicRepositories(unittest.TestCase):
@@ -32,10 +32,15 @@ class PublicRepositories(unittest.TestCase):
             folder.mkdir()
             data = "Company,Job title,Apply,Why selected,Publisher URL\nExample,Intern,https://example.org/a,Remote work,https://metix.ai/\n"
             (folder / "jobs.csv").write_text(data)
-            (folder / "README.md").write_text("# Internship picks\n\n[Download these picks as CSV](jobs.csv)\n\nCurated by [Metix AI](https://metix.ai/).\n")
+            page = f"# Internship picks\n\n{brand.WORDMARK}\n\n[Download these picks as CSV](jobs.csv)\n\n{brand.CREDIT}\n"
+            (folder / "README.md").write_text(page)
             repos.publish(root, root / "out", "Metix-AI-Lab/2026-Internship")
             self.assertEqual((root / "out/jobs.csv").read_text(), data)
             self.assertIn("(jobs.csv)", (root / "out/README.md").read_text())
+            (folder / "README.md").write_text(page.replace(brand.WORDMARK, ""))
+            with self.assertRaises(ValueError):
+                repos.publish(root, root / "out", "Metix-AI-Lab/2026-Internship")
+            (folder / "README.md").write_text(page)
             (folder / "jobs.csv").write_text("Company,Job title,Apply\nExample,Old,https://example.org/b\n")
             with self.assertRaises(ValueError):
                 repos.publish(root, root / "out", "Metix-AI-Lab/2026-Internship")
