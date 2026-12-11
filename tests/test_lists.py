@@ -82,6 +82,8 @@ class Sources(unittest.TestCase):
         row = feeds.greenhouse(raw)
         self.assertEqual(row.posted, "")
         self.assertEqual(row.url, "https://example.com/jobs?gh_jid=12")
+        asana = feeds.greenhouse({**raw, "id": 8443370, "absolute_url": "https://www.asana.com/jobs/apply/8443370"}, "asana")
+        self.assertEqual(asana.url, "https://job-boards.greenhouse.io/embed/job_app?for=asana&token=8443370")
         self.assertEqual(feeds.public_url("javascript:alert(1)"), "")
         self.assertIsNone(feeds.ashby({"isListed": False}))
         with self.assertRaises(ValueError):
