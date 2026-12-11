@@ -1,13 +1,9 @@
 """Publish each job list as the README and CSV of its own public repository."""
 import argparse
-import csv
-import io
 import posixpath
 import re
 from pathlib import Path
 from urllib.parse import urlsplit
-
-from .catalog import FIELDS
 
 OWNER = "Metix-AI-Lab"
 ORG = "https://github.com/" + OWNER
@@ -60,38 +56,15 @@ def portable_markdown(text, directory):
     return body.replace(HUB + "/issues/new", project_url(directory) + "/issues/new")
 
 
-def internship_index_csv(source):
-    header = None
-    records = []
-    for field in FIELDS:
-        with (source / "internships" / field / "jobs.csv").open(encoding="utf-8", newline="") as f:
-            reader = csv.DictReader(f)
-            if header is None:
-                header = reader.fieldnames
-            if not header or reader.fieldnames != header:
-                raise ValueError(f"Unexpected CSV header for {field}")
-            records.extend(reader)
-    records.sort(key=lambda r: (r["Company"].casefold(), r["Job title"].casefold(), r["Location"], r["Apply"]))
-    records.sort(key=lambda r: r["Date posted (UTC)"], reverse=True)
-    out = io.StringIO(newline="")
-    writer = csv.DictWriter(out, fieldnames=header, lineterminator="\n")
-    writer.writeheader()
-    writer.writerows(records)
-    return out.getvalue()
-
-
 def publish(source, output, repository):
     directory = next((p for p, name in PROJECTS.items() if repository == f"{OWNER}/{name}"), None)
     if directory is None:
         raise ValueError(f"Unrecognized listing repository: {repository}")
     folder = source / directory
     page = portable_markdown((folder / "README.md").read_text(encoding="utf-8"), directory)
-    if directory == "internships":
-        data = internship_index_csv(source)
-        page = page.replace("## Latest openings", "[Download the complete internship CSV](jobs.csv)\n\n## Latest openings")
-    else:
-        data = (folder / "jobs.csv").read_text(encoding="utf-8")
-    if not page.startswith("# ") or not data.startswith("Company,Job title,"):
+    data = (folder / "jobs.csv").read_text(encoding="utf-8")
+    header = data.partition("\n")[0].split(",")
+    if not page.startswith("# ") or header[:2] != ["Company", "Job title"] or "Why selected" not in header:
         raise ValueError("Upstream job page or CSV is incomplete")
     output.mkdir(parents=True, exist_ok=True)
     (output / "README.md").write_text(page, encoding="utf-8")
