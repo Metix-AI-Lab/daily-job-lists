@@ -86,7 +86,7 @@ A delayed feed can retain its previous UTC day’s records. Each CSV includes th
 | [Notion](<https://jobs.ashbyhq.com/notion>) | ashby | Refreshed | 2026-12-11 | 172 |
 | [Okta](<https://job-boards.greenhouse.io/okta>) | greenhouse | Refreshed | 2026-12-11 | 340 |
 | [OKX](<https://job-boards.greenhouse.io/okx>) | greenhouse | Refreshed | 2026-12-11 | 403 |
-| [OpenAI](<https://jobs.ashbyhq.com/openai>) | ashby | Refreshed | 2026-12-11 | 901 |
+| [OpenAI](<https://jobs.ashbyhq.com/openai>) | ashby | Refreshed | 2026-12-11 | 902 |
 | [PagerDuty](<https://job-boards.greenhouse.io/pagerduty>) | greenhouse | Refreshed | 2026-12-11 | 53 |
 | [Palantir Technologies](<https://jobs.lever.co/palantir>) | lever | Refreshed | 2026-12-11 | 309 |
 | [Pendo](<https://job-boards.greenhouse.io/pendo>) | greenhouse | Refreshed | 2026-12-11 | 21 |
