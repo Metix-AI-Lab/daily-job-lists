@@ -1,0 +1,38 @@
+name: Publish a job list
+on:
+  workflow_call:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository_owner == 'Metix-AI-Lab'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Check out the listing repository
+        uses: actions/checkout@v4
+        with:
+          path: listing
+          ref: main
+      - name: Read a single source snapshot
+        uses: actions/checkout@v4
+        with:
+          repository: Metix-AI-Lab/daily-job-lists
+          ref: main
+          path: directory
+          persist-credentials: false
+      - name: Generate the repository homepage and CSV
+        working-directory: directory
+        run: python3 -m joblists.repositories "$GITHUB_REPOSITORY" ../listing
+      - name: Publish changes to this repository
+        working-directory: listing
+        run: |
+          git add -- README.md jobs.csv
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          source_revision=$(git -C ../directory rev-parse --short HEAD)
+          git commit -m "Update job listings from daily-job-lists@$source_revision"
+          git push origin HEAD:refs/heads/main
