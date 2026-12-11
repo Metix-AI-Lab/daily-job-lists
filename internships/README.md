@@ -1,4 +1,4 @@
-# Internships jobs
+# Internships
 
 [All job lists](../README.md) · [US H-1B jobs](../h1b/README.md)
 
@@ -6,23 +6,23 @@
 
 | Career field | Jobs this week |
 | --- | ---: |
-| [Software Engineering](software-engineering/README.md) | 7 |
-| [Data Analysis & Science](data-analysis/README.md) | 0 |
-| [Business Analysis](business-analysis/README.md) | 1 |
-| [Management & Operations](management/README.md) | 6 |
-| [Engineering & Development](engineering/README.md) | 26 |
-| [Creative & Design](design/README.md) | 11 |
-| [Product Management](product-management/README.md) | 0 |
-| [Sales & Business Development](sales/README.md) | 1 |
-| [Accounting & Finance](accounting-finance/README.md) | 5 |
-| [Arts & Entertainment](arts-entertainment/README.md) | 1 |
-| [Legal & Compliance](legal/README.md) | 1 |
-| [Human Resources](human-resources/README.md) | 6 |
-| [Public Sector & Government](public-sector/README.md) | 7 |
-| [Education & Training](education/README.md) | 0 |
-| [Customer Service & Support](support/README.md) | 1 |
-| [Marketing & Communications](marketing/README.md) | 2 |
-| [Consulting](consulting/README.md) | 2 |
+| [Software Engineering](https://github.com/Metix-AI-Lab/2026-Software-Engineer-Internship) | 7 |
+| [Data Analysis & Science](https://github.com/Metix-AI-Lab/2026-Data-Analysis-Internship) | 0 |
+| [Business Analysis](https://github.com/Metix-AI-Lab/2026-Business-Analyst-Internship) | 1 |
+| [Management & Operations](https://github.com/Metix-AI-Lab/2026-Management-Internship) | 6 |
+| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineer-Internship) | 26 |
+| [Creative & Design](https://github.com/Metix-AI-Lab/2026-Design-Internship) | 11 |
+| [Product Management](https://github.com/Metix-AI-Lab/2026-Product-Management-Internship) | 0 |
+| [Sales & Business Development](https://github.com/Metix-AI-Lab/2026-Sales-Internship) | 1 |
+| [Accounting & Finance](https://github.com/Metix-AI-Lab/2026-Account-Internship) | 5 |
+| [Arts & Entertainment](https://github.com/Metix-AI-Lab/2026-Art-Internship) | 1 |
+| [Legal & Compliance](https://github.com/Metix-AI-Lab/2026-Legal-Internship) | 1 |
+| [Human Resources](https://github.com/Metix-AI-Lab/2026-HR-Internship) | 6 |
+| [Public Sector & Government](https://github.com/Metix-AI-Lab/2026-Public-Sector-Internship) | 7 |
+| [Education & Training](https://github.com/Metix-AI-Lab/2026-Education-Internship) | 0 |
+| [Customer Service & Support](https://github.com/Metix-AI-Lab/2026-Support-Internship) | 1 |
+| [Marketing & Communications](https://github.com/Metix-AI-Lab/2026-Marketing-Internship) | 2 |
+| [Consulting](https://github.com/Metix-AI-Lab/2026-Consultant-Internship) | 2 |
 
 ## Latest openings
 

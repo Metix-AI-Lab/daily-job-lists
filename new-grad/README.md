@@ -1,4 +1,4 @@
-# New Grad jobs
+# New grad jobs
 
 [All job lists](../README.md) · [US H-1B jobs](../h1b/README.md)
 
@@ -6,23 +6,23 @@
 
 | Career field | Jobs this week |
 | --- | ---: |
-| [Software Engineering](software-engineering/README.md) | 3 |
-| [Data Analysis & Science](data-analysis/README.md) | 3 |
-| [Business Analysis](business-analysis/README.md) | 0 |
-| [Management & Operations](management/README.md) | 9 |
-| [Engineering & Development](engineering/README.md) | 79 |
-| [Creative & Design](design/README.md) | 3 |
-| [Product Management](product-management/README.md) | 0 |
-| [Sales & Business Development](sales/README.md) | 32 |
-| [Accounting & Finance](accounting-finance/README.md) | 10 |
-| [Arts & Entertainment](arts-entertainment/README.md) | 0 |
-| [Legal & Compliance](legal/README.md) | 4 |
-| [Human Resources](human-resources/README.md) | 1 |
-| [Public Sector & Government](public-sector/README.md) | 26 |
-| [Education & Training](education/README.md) | 33 |
-| [Customer Service & Support](support/README.md) | 11 |
-| [Marketing & Communications](marketing/README.md) | 10 |
-| [Consulting](consulting/README.md) | 6 |
+| [Software Engineering](https://github.com/Metix-AI-Lab/2026-Software-Engineer-New-Grad) | 3 |
+| [Data Analysis & Science](https://github.com/Metix-AI-Lab/2026-Data-Analysis-New-Grad) | 3 |
+| [Business Analysis](https://github.com/Metix-AI-Lab/2026-Business-Analyst-New-Grad) | 0 |
+| [Management & Operations](https://github.com/Metix-AI-Lab/2026-Management-New-Grad) | 9 |
+| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) | 79 |
+| [Creative & Design](https://github.com/Metix-AI-Lab/2026-Design-New-Grad) | 3 |
+| [Product Management](https://github.com/Metix-AI-Lab/2026-Product-Management-New-Grad) | 0 |
+| [Sales & Business Development](https://github.com/Metix-AI-Lab/2026-Sales-New-Grad) | 32 |
+| [Accounting & Finance](https://github.com/Metix-AI-Lab/2026-Account-New-Grad) | 10 |
+| [Arts & Entertainment](https://github.com/Metix-AI-Lab/2026-Art-New-Grad) | 0 |
+| [Legal & Compliance](https://github.com/Metix-AI-Lab/2026-Legal-New-Grad) | 4 |
+| [Human Resources](https://github.com/Metix-AI-Lab/2026-HR-New-Grad) | 1 |
+| [Public Sector & Government](https://github.com/Metix-AI-Lab/2026-Public-Sector-New-Grad) | 26 |
+| [Education & Training](https://github.com/Metix-AI-Lab/2026-Education-New-Grad) | 33 |
+| [Customer Service & Support](https://github.com/Metix-AI-Lab/2026-Support-New-Grad) | 11 |
+| [Marketing & Communications](https://github.com/Metix-AI-Lab/2026-Marketing-New-Grad) | 10 |
+| [Consulting](https://github.com/Metix-AI-Lab/2026-Consultant-New-Grad) | 6 |
 
 ## Latest openings
 

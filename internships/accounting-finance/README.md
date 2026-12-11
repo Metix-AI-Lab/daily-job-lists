@@ -1,6 +1,6 @@
 # Accounting & Finance internships
 
-[All job lists](../../README.md) · [All internships fields](../README.md)
+[All job lists](../../README.md) · [All internship fields](../README.md)
 
 **2026-12-11 UTC** · **5** postings in the last 7 days · 129/129 employer feeds refreshed.
 

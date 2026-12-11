@@ -4,31 +4,31 @@ Find internships and entry-level roles in the United States and Canada. Select a
 
 **Updated 2026-12-11 UTC** · **77 internships** and **230 new grad openings** posted in the last 7 days.
 
-[Internships](internships/README.md) · [New grad](new-grad/README.md) · [US H-1B jobs (10, past 30 days)](h1b/README.md)
+[Internships](https://github.com/Metix-AI-Lab/2026-Internship) · [New grad](new-grad/README.md) · [US H-1B jobs (10, past 30 days)](https://github.com/Metix-AI-Lab/Daily-H1B-Jobs-In-Tech)
 
 ## Browse by career field
 
 | Career field | Internships · 7 days | New grad · 7 days |
 | --- | ---: | ---: |
-| Software Engineering | [7 jobs](internships/software-engineering/README.md) | [3 jobs](new-grad/software-engineering/README.md) |
-| Data Analysis & Science | [0 jobs](internships/data-analysis/README.md) | [3 jobs](new-grad/data-analysis/README.md) |
-| Business Analysis | [1 job](internships/business-analysis/README.md) | [0 jobs](new-grad/business-analysis/README.md) |
-| Management & Operations | [6 jobs](internships/management/README.md) | [9 jobs](new-grad/management/README.md) |
-| Engineering & Development | [26 jobs](internships/engineering/README.md) | [79 jobs](new-grad/engineering/README.md) |
-| Creative & Design | [11 jobs](internships/design/README.md) | [3 jobs](new-grad/design/README.md) |
-| Product Management | [0 jobs](internships/product-management/README.md) | [0 jobs](new-grad/product-management/README.md) |
-| Sales & Business Development | [1 job](internships/sales/README.md) | [32 jobs](new-grad/sales/README.md) |
-| Accounting & Finance | [5 jobs](internships/accounting-finance/README.md) | [10 jobs](new-grad/accounting-finance/README.md) |
-| Arts & Entertainment | [1 job](internships/arts-entertainment/README.md) | [0 jobs](new-grad/arts-entertainment/README.md) |
-| Legal & Compliance | [1 job](internships/legal/README.md) | [4 jobs](new-grad/legal/README.md) |
-| Human Resources | [6 jobs](internships/human-resources/README.md) | [1 job](new-grad/human-resources/README.md) |
-| Public Sector & Government | [7 jobs](internships/public-sector/README.md) | [26 jobs](new-grad/public-sector/README.md) |
-| Education & Training | [0 jobs](internships/education/README.md) | [33 jobs](new-grad/education/README.md) |
-| Customer Service & Support | [1 job](internships/support/README.md) | [11 jobs](new-grad/support/README.md) |
-| Marketing & Communications | [2 jobs](internships/marketing/README.md) | [10 jobs](new-grad/marketing/README.md) |
-| Consulting | [2 jobs](internships/consulting/README.md) | [6 jobs](new-grad/consulting/README.md) |
+| Software Engineering | [7 jobs](https://github.com/Metix-AI-Lab/2026-Software-Engineer-Internship) | [3 jobs](https://github.com/Metix-AI-Lab/2026-Software-Engineer-New-Grad) |
+| Data Analysis & Science | [0 jobs](https://github.com/Metix-AI-Lab/2026-Data-Analysis-Internship) | [3 jobs](https://github.com/Metix-AI-Lab/2026-Data-Analysis-New-Grad) |
+| Business Analysis | [1 job](https://github.com/Metix-AI-Lab/2026-Business-Analyst-Internship) | [0 jobs](https://github.com/Metix-AI-Lab/2026-Business-Analyst-New-Grad) |
+| Management & Operations | [6 jobs](https://github.com/Metix-AI-Lab/2026-Management-Internship) | [9 jobs](https://github.com/Metix-AI-Lab/2026-Management-New-Grad) |
+| Engineering & Development | [26 jobs](https://github.com/Metix-AI-Lab/2026-Engineer-Internship) | [79 jobs](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) |
+| Creative & Design | [11 jobs](https://github.com/Metix-AI-Lab/2026-Design-Internship) | [3 jobs](https://github.com/Metix-AI-Lab/2026-Design-New-Grad) |
+| Product Management | [0 jobs](https://github.com/Metix-AI-Lab/2026-Product-Management-Internship) | [0 jobs](https://github.com/Metix-AI-Lab/2026-Product-Management-New-Grad) |
+| Sales & Business Development | [1 job](https://github.com/Metix-AI-Lab/2026-Sales-Internship) | [32 jobs](https://github.com/Metix-AI-Lab/2026-Sales-New-Grad) |
+| Accounting & Finance | [5 jobs](https://github.com/Metix-AI-Lab/2026-Account-Internship) | [10 jobs](https://github.com/Metix-AI-Lab/2026-Account-New-Grad) |
+| Arts & Entertainment | [1 job](https://github.com/Metix-AI-Lab/2026-Art-Internship) | [0 jobs](https://github.com/Metix-AI-Lab/2026-Art-New-Grad) |
+| Legal & Compliance | [1 job](https://github.com/Metix-AI-Lab/2026-Legal-Internship) | [4 jobs](https://github.com/Metix-AI-Lab/2026-Legal-New-Grad) |
+| Human Resources | [6 jobs](https://github.com/Metix-AI-Lab/2026-HR-Internship) | [1 job](https://github.com/Metix-AI-Lab/2026-HR-New-Grad) |
+| Public Sector & Government | [7 jobs](https://github.com/Metix-AI-Lab/2026-Public-Sector-Internship) | [26 jobs](https://github.com/Metix-AI-Lab/2026-Public-Sector-New-Grad) |
+| Education & Training | [0 jobs](https://github.com/Metix-AI-Lab/2026-Education-Internship) | [33 jobs](https://github.com/Metix-AI-Lab/2026-Education-New-Grad) |
+| Customer Service & Support | [1 job](https://github.com/Metix-AI-Lab/2026-Support-Internship) | [11 jobs](https://github.com/Metix-AI-Lab/2026-Support-New-Grad) |
+| Marketing & Communications | [2 jobs](https://github.com/Metix-AI-Lab/2026-Marketing-Internship) | [10 jobs](https://github.com/Metix-AI-Lab/2026-Marketing-New-Grad) |
+| Consulting | [2 jobs](https://github.com/Metix-AI-Lab/2026-Consultant-Internship) | [6 jobs](https://github.com/Metix-AI-Lab/2026-Consultant-New-Grad) |
 
-The complete tables contain **1,784** internship and entry-level postings, including older jobs still listed by the employer. Open any field to search its CSV.
+The complete tables contain **1,784** internship and entry-level postings, including older jobs still listed by the employer. Each field opens its own GitHub repository with a full CSV. Star or watch the fields you follow.
 
 ## Latest openings
 
