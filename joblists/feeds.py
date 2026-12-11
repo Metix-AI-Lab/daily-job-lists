@@ -82,9 +82,14 @@ def public_url(value):
         return ""
 
 
-def greenhouse(j):
+def greenhouse(j, board=""):
     full = j.get("content", "")
-    return Posting(str(j["id"]), clean(j.get("title")), public_url(j.get("absolute_url")),
+    url = public_url(j.get("absolute_url"))
+    target = urlsplit(url)
+    if board == "asana" and target.hostname in {"asana.com", "www.asana.com"} and target.path.startswith("/jobs/apply/"):
+        # The Asana wrapper can show a 404 while its employer-hosted form is open.
+        url = "https://job-boards.greenhouse.io/embed/job_app?" + urlencode({"for": board, "token": j["id"]})
+    return Posting(str(j["id"]), clean(j.get("title")), url,
                    utc_day(j.get("first_published")), [(clean((j.get("location") or {}).get("name")), "")],
                    department=" ".join(d.get("name", "") for d in (j.get("departments") or [])),
                    description=plain(full), deadline=utc_day(j.get("application_deadline")),
@@ -165,7 +170,7 @@ def postings(source, read=fetch_json):
     name = quote(source.board)
     if source.provider == "greenhouse":
         data = read(f"https://boards-api.greenhouse.io/v1/boards/{name}/jobs?content=true")
-        return [greenhouse(j) for j in array(data, "jobs")]
+        return [greenhouse(j, source.board) for j in array(data, "jobs")]
     if source.provider == "ashby":
         data = read(f"https://api.ashbyhq.com/posting-api/job-board/{name}")
         return [job for j in array(data, "jobs") if (job := ashby(j))]
