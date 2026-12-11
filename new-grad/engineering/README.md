@@ -2,11 +2,11 @@
 
 [All job lists](../../README.md) · [All new grad fields](../README.md)
 
-**2026-12-11 UTC** · **77** postings in the last 7 days · 129/129 employer feeds refreshed.
+**2026-12-11 UTC** · **79** postings in the last 7 days · 129/129 employer feeds refreshed.
 
 United States and Canada. Includes graduate programs and roles labeled entry level, junior or level I. Check the experience requirements on the posting.
 
-[Open the complete CSV (381 listed postings)](jobs.csv) · [Source coverage](../../coverage.md)
+[Open the complete CSV (384 listed postings)](jobs.csv) · [Source coverage](../../coverage.md)
 
 ## Jobs posted 2026-12-05 to 2026-12-11
 
@@ -68,6 +68,8 @@ United States and Canada. Includes graduate programs and roles labeled entry lev
 | [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Sample Receiving Technician M-F 12pm-9pm, Environment Testing, New Hampshire](<https://jobs.smartrecruiters.com/Eurofins/744000166074229>) | Concord, NH, United States | Not stated | 2026-12-08 |
 | [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Sample Receiving Technician, Eurofins Environment Testing, New Hampshire](<https://jobs.smartrecruiters.com/Eurofins/744000166072939>) | Concord, NH, United States | Not stated | 2026-12-08 |
 | [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Sterile Technician/Medical Housekeeping - Night Shift](<https://jobs.smartrecruiters.com/Eurofins/744000166078259>) | Redmond, WA, United States | Not stated | 2026-12-08 |
+| [↳](<https://careers.smartrecruiters.com/Eurofins>) | [Upstream Process Development Engineer (Entry Level)](<https://jobs.smartrecruiters.com/Eurofins/744000166001759>) | West Point, PA, United States | Not stated | 2026-12-08 |
+| [Relativity Space](<https://job-boards.greenhouse.io/relativity>) | [Infrastructure Engineer I](<https://boards.greenhouse.io/relativity/jobs/8975125002?gh_jid=8975125002>) | Stennis Space Center, Mississippi, United States | Not stated | 2026-12-08 |
 | [Turner &amp; Townsend](<https://careers.smartrecruiters.com/TurnerTownsend>) | [Cost Management Construction Project Analyst – Graduate Development Program](<https://jobs.smartrecruiters.com/TurnerTownsend/744000165999849>) | San Francisco, California, United States | Not stated | 2026-12-08 |
 | [↳](<https://careers.smartrecruiters.com/TurnerTownsend>) | [Cost Management Construction Project Analyst – Graduate Development Program](<https://jobs.smartrecruiters.com/TurnerTownsend/744000166018739>) | Seattle, Washington, United States | Not stated | 2026-12-08 |
 | [↳](<https://careers.smartrecruiters.com/TurnerTownsend>) | [Project Management Construction Project Analyst – Graduate Development Program](<https://jobs.smartrecruiters.com/TurnerTownsend/744000166006479>) | San Francisco, California, United States | Not stated | 2026-12-08 |

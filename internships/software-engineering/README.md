@@ -6,7 +6,7 @@
 
 United States and Canada. Employers identify these roles as internships, co-ops or student placements.
 
-[Open the complete CSV (107 listed postings)](jobs.csv) · [Source coverage](../../coverage.md)
+[Open the complete CSV (106 listed postings)](jobs.csv) · [Source coverage](../../coverage.md)
 
 ## Jobs posted 2026-12-05 to 2026-12-11
 

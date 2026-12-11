@@ -6,15 +6,15 @@
 
 | Career field | Jobs this week |
 | --- | ---: |
-| [Software Engineering](software-engineering/README.md) | 6 |
+| [Software Engineering](software-engineering/README.md) | 3 |
 | [Data Analysis & Science](data-analysis/README.md) | 3 |
 | [Business Analysis](business-analysis/README.md) | 0 |
 | [Management & Operations](management/README.md) | 9 |
-| [Engineering & Development](engineering/README.md) | 77 |
+| [Engineering & Development](engineering/README.md) | 79 |
 | [Creative & Design](design/README.md) | 3 |
 | [Product Management](product-management/README.md) | 0 |
 | [Sales & Business Development](sales/README.md) | 32 |
-| [Accounting & Finance](accounting-finance/README.md) | 9 |
+| [Accounting & Finance](accounting-finance/README.md) | 10 |
 | [Arts & Entertainment](arts-entertainment/README.md) | 0 |
 | [Legal & Compliance](legal/README.md) | 4 |
 | [Human Resources](human-resources/README.md) | 1 |

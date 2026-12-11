@@ -10,15 +10,15 @@ Find internships and entry-level roles in the United States and Canada. Select a
 
 | Career field | Internships · 7 days | New grad · 7 days |
 | --- | ---: | ---: |
-| Software Engineering | [7 jobs](internships/software-engineering/README.md) | [6 jobs](new-grad/software-engineering/README.md) |
+| Software Engineering | [7 jobs](internships/software-engineering/README.md) | [3 jobs](new-grad/software-engineering/README.md) |
 | Data Analysis & Science | [0 jobs](internships/data-analysis/README.md) | [3 jobs](new-grad/data-analysis/README.md) |
 | Business Analysis | [1 job](internships/business-analysis/README.md) | [0 jobs](new-grad/business-analysis/README.md) |
 | Management & Operations | [6 jobs](internships/management/README.md) | [9 jobs](new-grad/management/README.md) |
-| Engineering & Development | [26 jobs](internships/engineering/README.md) | [77 jobs](new-grad/engineering/README.md) |
+| Engineering & Development | [26 jobs](internships/engineering/README.md) | [79 jobs](new-grad/engineering/README.md) |
 | Creative & Design | [11 jobs](internships/design/README.md) | [3 jobs](new-grad/design/README.md) |
 | Product Management | [0 jobs](internships/product-management/README.md) | [0 jobs](new-grad/product-management/README.md) |
 | Sales & Business Development | [1 job](internships/sales/README.md) | [32 jobs](new-grad/sales/README.md) |
-| Accounting & Finance | [5 jobs](internships/accounting-finance/README.md) | [9 jobs](new-grad/accounting-finance/README.md) |
+| Accounting & Finance | [5 jobs](internships/accounting-finance/README.md) | [10 jobs](new-grad/accounting-finance/README.md) |
 | Arts & Entertainment | [1 job](internships/arts-entertainment/README.md) | [0 jobs](new-grad/arts-entertainment/README.md) |
 | Legal & Compliance | [1 job](internships/legal/README.md) | [4 jobs](new-grad/legal/README.md) |
 | Human Resources | [6 jobs](internships/human-resources/README.md) | [1 job](new-grad/human-resources/README.md) |
