@@ -48,6 +48,12 @@ class Classification(unittest.TestCase):
         self.assertIsNone(catalog.country_of("London, CA", "UK"))
         self.assertIsNone(catalog.country_of("CA", "GB"))
         self.assertEqual(catalog.work_model("", "Chicago"), "Not stated")
+        self.assertEqual(catalog.locations_for("Chicago, Toronto, US-Remote"), [
+            ("Chicago", "US"), ("Toronto", "CA"), ("US-Remote", "US")])
+        self.assertEqual(catalog.locations_for("Toronto, ON • Boston, MA"), [("Toronto, ON","CA"),("Boston, MA","US")])
+        self.assertEqual(catalog.locations_for("London, UK or Boston, MA"), [("Boston, MA","US")])
+        self.assertIsNone(catalog.stage_of("Area Sales Manager - Colorado", level="Entry Level"))
+        self.assertEqual(catalog.stage_of("Product Manager, New Grad", level="Entry Level"), "new-grad")
 
     def test_h1b_evidence(self):
         cases = {("ashby/example", "software-engineering"): [
