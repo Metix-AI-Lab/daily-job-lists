@@ -36,7 +36,7 @@ TITLE_RULES = [(key, words(pattern)) for key, pattern in [
     ("legal", r"legal|paralegal|attorney|counsel|law clerk|compliance|privacy counsel|juris doctor"),
     ("education", r"teacher|teaching|educator|instructional|curriculum|tutor(?:ing)?|school leader|classroom|education(?:al)?|training specialist"),
     ("product-management", r"product (?:manag(?:er|ers|ement)|owner|lead)|associate product manager|product strategy|APM"),
-    ("accounting-finance", r"account(?:ing|ant)|financ(?:e|ial)|treasury|audit(?:or|ing)?|tax|bookkeep(?:er|ing)|investment|actuar(?:ial|y)|underwrit(?:er|ing)|banking|equity research|controller|payroll"),
+    ("accounting-finance", r"account(?:ing|ant)|financ(?:e|ial)|treasury|audit(?:or|ing)?|tax|bookkeep(?:er|ing)|investment|actuar(?:ial|y)|underwrit(?:er|ing)|banking|equity research|controller|payroll|payments? analysts?"),
     ("business-analysis", r"business (?:systems? |intelligence |process )?analys(?:t|is|ts)|business intelligence|business analytics|strategy analyst|operations (?:analyst|research)"),
     ("data-analysis", r"data (?:analys(?:t|is|ts)|analytics|scien(?:ce|tist)s?|engineering|engineers?)|analytics engineers?|quantitative (?:research(?:er)?|analyst)|business data|biostatistic(?:s|ian)|statistician|machine learning scien(?:ce|tist)|applied scien(?:ce|tist)"),
     ("support", r"customer (?:service|care|support|success|experience)|technical support|support (?:engineer|specialist|representative)|help ?desk|service desk"),
@@ -46,7 +46,7 @@ TITLE_RULES = [(key, words(pattern)) for key, pattern in [
     ("arts-entertainment", r"animation|animator|artist|music|broadcast(?:ing)?|film|cinema|television|entertainment|theat(?:re|er)|editorial|video produc(?:er|tion)|post[- ]production|newsroom|journalis(?:m|t)|visual effects|game produc(?:er|tion)"),
     ("engineering", r"(?:mechanical|civil|chemical|aerospace|electrical|electronics|hardware|industrial|manufacturing|systems safety|structural|process|environmental|power|thermal|materials|quality|optical|geotechnical|transportation|water|geology|geological|test|construction|field|automation|verification) engineer(?:ing)?|design verification|architecture intern|architectural|construction|mechatronics"),
     ("design", r"design(?:er|ers)?|UX|UI|user experience|user interface|user research|graphic artist|creative director|art director|creative services|illustrat(?:or|ion)"),
-    ("software-engineering", r"software|developers?|development engineer|frontend|front[- ]end|backend|back[- ]end|full[- ]?stack|machine learning|ML engineer|A\.?I\.? (?:engineer|integration)|artificial intelligence|computer science|cybersecurity|security engineer|DevOps|SRE|site reliability|cloud engineer|embedded|firmware|mobile engineer|infrastructure engineer|platform engineer|distributed systems|technical staff|programmer|SWE"),
+    ("software-engineering", r"software|developers?|frontend|front[- ]end|backend|back[- ]end|full[- ]?stack|machine learning|ML engineer|A\.?I\.? (?:engineer|integration)|artificial intelligence|computer science|cybersecurity|security engineer|DevOps|SRE|site reliability|cloud engineer|embedded|firmware|mobile engineer|(?:cloud|network|IT|platform) infrastructure|platform engineer|distributed systems|technical staff|programmer|SWE"),
     ("engineering", r"engineers?|engineering|R&D|architects?|technician|survey(?:or|ing)|scientist"),
     ("management", r"management|operations?|supply chain|logistics|project manage(?:r|ment)|program manage(?:r|ment)|strategy|procurement|executive"),
 ]]
@@ -55,7 +55,13 @@ HINTS = {"education": "education", "engineering": "engineering", "finance": "acc
          "product": "product-management", "government": "public-sector"}
 
 
+GENERIC_INFRA = re.compile(r"^(?:(?:junior|senior|sr\.?|staff|principal|lead) )?infrastructure engineer(?:ing)?\b", re.I)
+DIGITAL_INFRA_TEAM = words(r"cloud|software|computing|DevOps|SRE|network|information technology|platform engineering")
+
+
 def classify(title, department="", employer=""):
+    if GENERIC_INFRA.search(title) and DIGITAL_INFRA_TEAM.search(department):
+        return "software-engineering"
     for text in (title, department):
         for key, pattern in TITLE_RULES:
             if pattern.search(text):
