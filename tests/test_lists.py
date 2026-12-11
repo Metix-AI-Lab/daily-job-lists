@@ -6,7 +6,7 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
-from joblists import catalog, feeds, refresh, render
+from joblists import catalog, curation, feeds, refresh, render
 
 
 TODAY = date(2026, 12, 11)
@@ -15,7 +15,7 @@ SRC = feeds.Source("ashby", "example", "Example")
 
 def posting(id="a", title="Software Engineer Intern", day="2026-12-11", **changes):
     values = dict(id=id, title=title, posted=day, url="https://example.com/jobs/" + id,
-                  locations=[("Boston", "US")], description="We can sponsor H-1B visas.")
+                  locations=[("Boston", "US")], description="We can sponsor H-1B visas.", mode="Remote")
     return feeds.Posting(**{**values, **changes})
 
 
@@ -102,6 +102,19 @@ class Sources(unittest.TestCase):
         with self.assertRaises(ValueError):
             feeds.array({"error": "service unavailable"}, "jobs")
 
+    def test_employer_pay(self):
+        self.assertEqual(feeds.pay_label(18.5, 21, "CAD", "HOURLY"), "CAD 18.5 to 21/hour")
+        self.assertEqual(feeds.pay_label(None, 0, "USD", "year"), "")
+        self.assertEqual(feeds.pay_label(40, 20, "USD", "year"), "")
+        self.assertEqual(feeds.pay_label(80000, 80000, "USD", ""), "Pay disclosed")
+        self.assertEqual(feeds.smart_pay({"salary": {"min": 75000, "max": 75000, "currency": "USD"}, "period": "YEARLY"}), "USD 75,000/year")
+        gh = feeds.Source("greenhouse", "acme", "Acme")
+        pay = feeds.detail_pay(gh, posting(), lambda _: {"pay_input_ranges": [
+            {"min_cents": 2000, "max_cents": 2500, "currency_type": "USD", "title": "Hourly rate"}]})
+        self.assertEqual(pay, "USD 20 to 25/hour")
+        components = [{"compensationType": "Bonus", "minValue": 10000, "maxValue": 10000, "interval": "1 YEAR", "currencyCode": "USD"}]
+        self.assertEqual(feeds.ashby({"compensation": {"summaryComponents": components}}).pay, "")
+
     def test_smart_pages(self):
         def read(url):
             params = parse_qs(urlsplit(url).query)
@@ -119,9 +132,9 @@ class Sources(unittest.TestCase):
 
 class Publication(unittest.TestCase):
     def test_window_dedup_locations_and_navigation(self):
-        items = [posting("new"), posting("edge", day="2026-12-05"), posting("old", day="2026-12-04"),
+        items = [posting("new"), posting("edge", day="2026-12-09", company="Beta"), posting("old", day="2026-12-08"),
                  posting("future", day="2026-12-12"), posting("expired", deadline="2026-12-10"),
-                 posting("foreign", locations=[("Paris", "FR")]), posting("ca", locations=[("Toronto", "CA")]),
+                 posting("foreign", locations=[("Paris", "FR")]), posting("ca", locations=[("Toronto", "CA")], company="Canada Inc"),
                  posting("both", locations=[("Toronto", "CA"), ("Seattle", "US")]),
                  posting("same-url", url="https://example.com/jobs/new"),
                  posting("grad", title="Product Manager, New Grad")]
@@ -135,18 +148,57 @@ class Publication(unittest.TestCase):
             refresh.publish(root, [SRC], current, {}, TODAY)
             board = root / "internships/software-engineering/README.md"
             page = board.read_text()
-            self.assertIn("**4** postings in the last 7 days", page)
-            self.assertNotIn("2026-12-04", page)
-            self.assertIn("2026-12-05", page)
+            self.assertIn("**3 picks**", page)
+            self.assertNotIn("2026-12-08", page)
+            self.assertIn("2026-12-09", page)
             with (board.parent / "jobs.csv").open() as f:
                 rows = list(csv.DictReader(f))
-            self.assertEqual(len(rows), 5)
-            self.assertTrue(any(r["Date posted (UTC)"] == "2026-12-04" for r in rows))
+            self.assertEqual(len(rows), 3)
+            self.assertEqual([r["Date posted (UTC)"] for r in rows], ["2026-12-11", "2026-12-11", "2026-12-09"])
+            self.assertEqual([r["Apply"] for r in rows], re.findall(r"\]\(<(https://example.com/jobs/[^>]+)>\)", page))
+            self.assertEqual(len({r["Company"] for r in rows}), len(rows))
             self.assertEqual(len(list(root.glob("*/*/README.md"))), 34)
+            for file in [*(root.rglob("README.md")), root / "coverage.md"]:
+                self.assertEqual(file.read_text().count("[Metix AI](https://metix.ai/)"), 1, file)
+            self.assertTrue(all(r["Publisher URL"] == "https://metix.ai/" for r in rows))
             for file in root.rglob("README.md"):
                 for target in re.findall(r"\]\(([^<)#]+)\)", file.read_text()):
                     if not target.startswith("https://"):
                         self.assertTrue((file.parent / target).is_file(), (file, target))
+
+    def test_latest_picks_need_evidence_and_distinct_employers(self):
+        items = [posting("recent", day="2026-12-11", company="Newest"),
+                 posting("well-paid", day="2026-12-10", company="Paid", pay="USD 45/hour"),
+                 posting("duplicate-employer", day="2026-12-09", company=" paid "),
+                 posting("bare", company="Bare", mode=""),
+                 posting("unpaid", title="Unpaid Software Engineering Intern", company="Unpaid", mode="Remote"),
+                 posting("ats-only", title="Process Engineer", level="Entry Level", company="Generic"),
+                 posting("coop", title="Software Engineer Co-op", company="Placement", mode=""),
+                 posting("stale", company="Stale"),
+                 posting("closed", company="Closed", deadline="2026-12-10")]
+        candidates = [{**r, "verified": "2026-12-10" if r["company"] == "Stale" else str(TODAY)}
+                      for r in refresh.rows_for(SRC, items, TODAY, {})]
+        chosen = curation.select(candidates, TODAY, 3)
+        self.assertEqual([r["company"] for r in chosen], ["Newest", "Placement", "Paid"])
+        self.assertIn("USD 45/hour", chosen[-1]["highlight"])
+        self.assertEqual(curation.select(candidates, date(2026, 12, 14), 3), [])
+        historical = {**candidates[0], "evidence": "Historical LCA", "mode": "", "pay": "", "stage": ""}
+        self.assertEqual(curation.select([historical], TODAY, 3, visa=True), [])
+        self.assertEqual(len(curation.select([{**historical, "evidence": "Posting mentions H-1B support"}], TODAY, 3, visa=True)), 1)
+
+    def test_index_csv_is_the_same_eight_visible_picks(self):
+        items = [posting(str(i), title=title, company=f"Employer {i:02}") for i, title in enumerate([
+            "Software Engineer Intern", "Marketing Intern", "Data Analyst Intern", "Law Clerk Intern",
+            "Sales Intern", "Human Resources Intern", "Design Intern", "Finance Intern", "Teaching Intern", "Consulting Intern"])]
+        record = {"checked": str(TODAY), "listed": len(items), "jobs": refresh.rows_for(SRC, items, TODAY, {})}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            refresh.publish(root, [SRC], {SRC.key: record}, {}, TODAY)
+            for folder in (root, root / "internships"):
+                with (folder / "jobs.csv").open() as f:
+                    urls = [r["Apply"] for r in csv.DictReader(f)]
+                self.assertEqual(len(urls), 8)
+                self.assertEqual(urls, re.findall(r"\]\(<(https://example.com/jobs/[^>]+)>\)", (folder / "README.md").read_text()))
 
     def test_failed_source_and_closures(self):
         record = {"checked": str(TODAY), "listed": 1, "jobs": []}
