@@ -2,6 +2,7 @@
 import gzip
 import html
 import json
+import math
 import re
 import time
 from dataclasses import dataclass
@@ -25,6 +26,7 @@ class Posting:
     description: str = ""
     deadline: str = ""
     company: str = ""
+    pay: str = ""
 
 
 @dataclass
@@ -82,6 +84,65 @@ def public_url(value):
         return ""
 
 
+PAY_PERIODS = {v: name for name, variants in {
+    'hour': ('hour', 'hourly', 'per hour', '1 hour'), 'day': ('day', 'daily', '1 day'),
+    'week': ('week', 'weekly', '1 week'), 'month': ('month', 'monthly', '1 month'),
+    'year': ('year', 'yearly', 'annual', 'annually', 'per year', '1 year'),
+}.items() for v in variants}
+
+
+def pay_label(low, high, currency, period, divisor=1):
+    try:
+        low, high = float(low) / divisor, float(high) / divisor
+    except (TypeError, ValueError, OverflowError):
+        return ''
+    if not (math.isfinite(low) and math.isfinite(high) and 0 < low <= high):
+        return ''
+    currency = clean(currency).upper()
+    unit = PAY_PERIODS.get(clean(period).lower())
+    if not re.fullmatch('[A-Z]{3}', currency) or not unit:
+        return 'Pay disclosed'
+    amounts = [f'{v:,.2f}'.rstrip('0').rstrip('.') for v in (low, high)]
+    amount = amounts[0] if low == high else ' to '.join(amounts)
+    return f'{currency} {amount}/{unit}'
+
+
+def single_pay(labels):
+    distinct = {label for label in labels if label}
+    if len(distinct) > 1:
+        return 'Pay disclosed (varies by location or tier)'
+    return next(iter(distinct), '')
+
+
+def detail_pay(source, job, read):
+    """Read optional public salary data only for shortlisted-window candidates."""
+    board, job_id = quote(source.board, safe=''), quote(job.id, safe='')
+    if source.provider == 'greenhouse':
+        data = read(f'https://boards-api.greenhouse.io/v1/boards/{board}/jobs/{job_id}?pay_transparency=true')
+        ranges = []
+        for band in data.get('pay_input_ranges') or []:
+            # Greenhouse does not supply a standard period field. Use the band
+            # title only if it explicitly names hourly or annual pay.
+            unit = re.search(r'\b(hourly|annual|yearly|monthly|weekly|daily)\b', clean(band.get('title')), re.I)
+            ranges.append(pay_label(band.get('min_cents'), band.get('max_cents'), band.get('currency_type'),
+                                    unit[0] if unit else '', 100))
+        return single_pay(ranges)
+    data = read(f'https://api.smartrecruiters.com/v1/companies/{board}/postings/{job_id}')
+    return smart_pay(data.get('compensation'))
+
+
+def smart_pay(compensation):
+    if not isinstance(compensation, dict):
+        return ''
+    salary = compensation.get('salary') or compensation
+    if not isinstance(salary, dict):
+        return ''
+    currency = salary.get('currency') or compensation.get('currency')
+    if isinstance(currency, dict):
+        currency = currency.get('code')
+    return pay_label(salary.get('min'), salary.get('max'), currency, compensation.get('period') or salary.get('period'))
+
+
 def greenhouse(j, board=""):
     full = j.get("content", "")
     url = public_url(j.get("absolute_url"))
@@ -106,11 +167,14 @@ def ashby(j):
         label = clean(entry.get("location") or addr.get("addressLocality"))
         country = clean(addr.get("addressCountry"))
         locations.append((label, country))
+    comp = j.get('compensation') or {}
+    pay = single_pay(pay_label(c.get('minValue'), c.get('maxValue'), c.get('currencyCode'), c.get('interval'))
+                     for c in comp.get('summaryComponents') or [] if c.get('compensationType') == 'Salary')
     return Posting(str(j.get("id") or j.get("jobUrl")), clean(j.get("title")), public_url(j.get("jobUrl")),
                    utc_day(j.get("publishedAt")), locations, clean(j.get("department")), clean(j.get("employmentType")),
                    mode=j.get("workplaceType") or ("Remote" if j.get("isRemote") else ""),
                    description=clean(j.get("descriptionPlain") or plain(j.get("descriptionHtml"))),
-                   deadline=utc_day(j.get("applicationDeadline")))
+                   deadline=utc_day(j.get("applicationDeadline")), pay=pay)
 
 
 def lever(j):
@@ -118,11 +182,13 @@ def lever(j):
     locations = c.get("allLocations") or [c.get("location")]
     details = [j.get("descriptionPlain", ""), j.get("additionalPlain", "")]
     details.extend(plain(item.get("content")) for item in (j.get("lists") or []))
+    band = j.get('salaryRange') or {}
     return Posting(str(j["id"]), clean(j.get("text")), public_url(j.get("hostedUrl")),
                    utc_day(j.get("createdAt")), [(clean(v), clean(j.get("country")) if len(locations) == 1 else "")
                                                    for v in locations],
                    clean(c.get("department") or c.get("team")), clean(c.get("commitment")),
-                   mode=clean(j.get("workplaceType")), description=" ".join(filter(None, details)))
+                   mode=clean(j.get("workplaceType")), description=" ".join(filter(None, details)),
+                   pay=pay_label(band.get('min'), band.get('max'), band.get('currency'), band.get('interval')))
 
 
 def smart(j, board):
@@ -134,7 +200,7 @@ def smart(j, board):
                    [(location, clean(loc.get("country")))], clean((j.get("function") or {}).get("label")),
                    clean((j.get("typeOfEmployment") or {}).get("label")), clean((j.get("experienceLevel") or {}).get("label")),
                    clean(loc.get("locationType") or ("Remote" if loc.get("remote") else "")),
-                   company=clean(company.get("name")))
+                   company=clean(company.get("name")), pay=smart_pay(j.get('compensation')))
 
 
 def fetch_json(url):
@@ -172,7 +238,7 @@ def postings(source, read=fetch_json):
         data = read(f"https://boards-api.greenhouse.io/v1/boards/{name}/jobs?content=true")
         return [greenhouse(j, source.board) for j in array(data, "jobs")]
     if source.provider == "ashby":
-        data = read(f"https://api.ashbyhq.com/posting-api/job-board/{name}")
+        data = read(f"https://api.ashbyhq.com/posting-api/job-board/{name}?includeCompensation=true")
         return [job for j in array(data, "jobs") if (job := ashby(j))]
     if source.provider == "lever":
         # The unpaginated JSON endpoint returns all published postings.
