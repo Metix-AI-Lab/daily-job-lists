@@ -6,7 +6,7 @@
 
 The internship and new grad indexes cover 17 career fields in the United States and Canada. Each field page shows up to 100 openings posted in the last seven UTC calendar days, including today. Its CSV contains every matching posting in the latest available employer feeds with a usable publication date. It includes older open postings.
 
-An internship, co-op, student placement or summer analyst role needs an employer-provided title or employment level that identifies the placement. New grad pages include graduate programs, entry-level and junior titles, level I roles and postings marked entry-level by the employer. Employers set the actual eligibility requirements. Senior and intern-program staff titles are excluded from this classification. Roles with an unclear career field or location are omitted.
+An internship, co-op, student placement or summer analyst role needs an employer-provided title or employment level that identifies the placement. New grad pages include graduate programs, entry-level and junior titles, level I roles and postings marked entry-level by the employer. A management or supervisory title needs a graduate or entry-level signal in its own title. Employers set the eligibility requirements on each posting. Roles with an unclear career field or location are omitted.
 
 The job title determines the career field. The employer’s department or function helps when a title is generic. A job has one primary career field and career stage. A qualifying US job can also appear on the H-1B board. The two sets of numbers can overlap.
 
