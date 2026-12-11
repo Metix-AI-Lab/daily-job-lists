@@ -39,6 +39,19 @@ class Classification(unittest.TestCase):
         self.assertIsNone(catalog.classify("Summer Intern", "Unassigned"))
         self.assertEqual(len(catalog.FIELDS), 17)
 
+    def test_software_engineering_boundaries(self):
+        cases = [
+            ("Clinical Site Payment Analyst", "Information Technology", "accounting-finance"),
+            ("Upstream Process Development Engineer (Entry Level)", "Engineering", "engineering"),
+            ("Software Development Engineer I", "Engineering", "software-engineering"),
+            ("Infrastructure Engineer I", "Stennis Build and Design", "engineering"),
+            ("Infrastructure Engineer I", "Cloud Platform", "software-engineering"),
+            ("Cloud Infrastructure Engineer I", "Engineering", "software-engineering"),
+        ]
+        for title, department, expected in cases:
+            with self.subTest(title=title, department=department):
+                self.assertEqual(catalog.classify(title, department), expected)
+
     def test_geography(self):
         self.assertEqual(catalog.country_of("Vancouver, BC"), "CA")
         self.assertEqual(catalog.country_of("London, Ontario, Canada"), "CA")
