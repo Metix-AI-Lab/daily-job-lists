@@ -4,6 +4,7 @@ import re
 from datetime import timedelta
 
 from .catalog import FIELDS, H1B_FIELDS, STAGES
+from .repositories import project_url
 
 
 def md(text):
@@ -83,7 +84,9 @@ def write_pages(root, rows, sources, current, failures, today):
     h1b = [r for r in rows if r["evidence"] and r["posted"] >= visa_start]
     good, total = len(sources) - len(failures), len(sources)
     counts = {s: {} for s in STAGES}
-    for stage, stage_label in STAGES.items():
+    for stage in STAGES:
+        stage_label = "internship" if stage == "internships" else "new grad"
+        index_title = "Internships" if stage == "internships" else "New grad jobs"
         for family, label in FIELDS.items():
             all_jobs = [r for r in rows if r["stage"] == stage and r["field"] == family]
             window = [r for r in all_jobs if r["posted"] >= start]
@@ -95,7 +98,7 @@ def write_pages(root, rows, sources, current, failures, today):
                     if stage == "internships" else
                     "Includes graduate programs and roles labeled entry level, junior or level I. Check the experience requirements on the posting.")
             write(dest / "README.md", [
-                f"# {headline}", "", f"[All job lists](../../README.md) · [All {stage_label.lower()} fields](../README.md)", "",
+                f"# {headline}", "", f"[All job lists](../../README.md) · [All {stage_label} fields](../README.md)", "",
                 counts_line(today, f"**{len(window)}** postings in the last 7 days", good, total), "",
                 f"United States and Canada. {note}", "",
                 f"[Open the complete CSV ({len(all_jobs)} listed postings)](jobs.csv) · [Source coverage](../../coverage.md)", "",
@@ -104,10 +107,10 @@ def write_pages(root, rows, sources, current, failures, today):
                 *job_table(window), "", "[Metix AI](https://metix.ai/) · [Report a correction](https://github.com/Metix-AI-Lab/daily-job-lists/issues/new)"])
         all_stage = [r for r in recent if r["stage"] == stage]
         write(root / stage / "README.md", [
-            f"# {stage_label} jobs", "", "[All job lists](../README.md) · [US H-1B jobs](../h1b/README.md)", "",
+            f"# {index_title}", "", "[All job lists](../README.md) · [US H-1B jobs](../h1b/README.md)", "",
             counts_line(today, f"**{len(all_stage)}** postings in the last 7 days", good, total), "",
             "| Career field | Jobs this week |", "| --- | ---: |",
-            *[f"| [{name}]({slug}/README.md) | {counts[stage][slug]} |" for slug, name in FIELDS.items()],
+            *[f"| [{name}]({project_url(stage + '/' + slug)}) | {counts[stage][slug]} |" for slug, name in FIELDS.items()],
             "", "## Latest openings", "", *job_table(all_stage, limit=10)])
 
     csv_table(root / "h1b" / "jobs.csv", h1b, visa=True)
@@ -129,10 +132,10 @@ def write_pages(root, rows, sources, current, failures, today):
         "# Daily job lists by Metix AI", "",
         "Find internships and entry-level roles in the United States and Canada. Select a career field, then open a job title to apply on the employer’s site.", "",
         f"**Updated {today} UTC** · **{total_intern} internships** and **{total_grad} new grad openings** posted in the last 7 days.", "",
-        f"[Internships](internships/README.md) · [New grad](new-grad/README.md) · [US H-1B jobs ({len(h1b)}, past 30 days)](h1b/README.md)", "",
+        f"[Internships]({project_url('internships')}) · [New grad](new-grad/README.md) · [US H-1B jobs ({len(h1b)}, past 30 days)]({project_url('h1b')})", "",
         "## Browse by career field", "", "| Career field | Internships · 7 days | New grad · 7 days |", "| --- | ---: | ---: |",
-        *[f"| {name} | [{job_count(counts['internships'][slug])}](internships/{slug}/README.md) | [{job_count(counts['new-grad'][slug])}](new-grad/{slug}/README.md) |" for slug, name in FIELDS.items()],
-        "", f"The complete tables contain **{sum(bool(r['stage']) for r in rows):,}** internship and entry-level postings, including older jobs still listed by the employer. Open any field to search its CSV.", "",
+        *[f"| {name} | [{job_count(counts['internships'][slug])}]({project_url('internships/' + slug)}) | [{job_count(counts['new-grad'][slug])}]({project_url('new-grad/' + slug)}) |" for slug, name in FIELDS.items()],
+        "", f"The complete tables contain **{sum(bool(r['stage']) for r in rows):,}** internship and entry-level postings, including older jobs still listed by the employer. Each field opens its own GitHub repository with a full CSV. Star or watch the fields you follow.", "",
         "## Latest openings", "", *job_table(recent, limit=10), "",
         f"[Source coverage ({good}/{total} feeds refreshed)](coverage.md) · [How listings are selected](METHODOLOGY.md) · [Report a correction](https://github.com/Metix-AI-Lab/daily-job-lists/issues/new) · [Metix AI](https://metix.ai/)"])
     lines = ["# Source coverage", "", "[All job lists](README.md) · [Selection rules](METHODOLOGY.md)", "",
