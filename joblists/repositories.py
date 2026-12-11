@@ -5,6 +5,8 @@ import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from . import brand
+
 OWNER = "Metix-AI-Lab"
 ORG = "https://github.com/" + OWNER
 HUB = ORG + "/daily-job-lists"
@@ -64,7 +66,7 @@ def publish(source, output, repository):
     page = portable_markdown((folder / "README.md").read_text(encoding="utf-8"), directory)
     data = (folder / "jobs.csv").read_text(encoding="utf-8")
     header = data.partition("\n")[0].split(",")
-    if (not page.startswith("# ") or "[Metix AI](https://metix.ai/)" not in page
+    if (not page.startswith("# ") or brand.WORDMARK not in page or brand.CREDIT not in page
             or header[:2] != ["Company", "Job title"] or not {"Why selected", "Publisher URL"}.issubset(header)):
         raise ValueError("Upstream job page or CSV is incomplete")
     output.mkdir(parents=True, exist_ok=True)
