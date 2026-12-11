@@ -1,5 +1,3 @@
-import csv
-import io
 import tempfile
 import unittest
 from pathlib import Path
@@ -27,19 +25,18 @@ class PublicRepositories(unittest.TestCase):
         index = repos.portable_markdown("[Software](software-engineering/README.md)", "internships")
         self.assertIn(repos.project_url("internships/software-engineering"), index)
 
-    def test_internship_index_csv_contains_all_fields(self):
+    def test_index_publishes_the_same_curated_csv(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
-            for i, field in enumerate(catalog.FIELDS):
-                folder = root / "internships" / field
-                folder.mkdir(parents=True)
-                with (folder / "jobs.csv").open("w", newline="") as f:
-                    writer = csv.writer(f)
-                    writer.writerow(["Company", "Job title", "Location", "Date posted (UTC)", "Apply"])
-                    writer.writerow(["Company", field, "New York, NY", f"2026-12-{i+1:02}", f"https://example.com/{field}"])
-            (root / "internships/README.md").write_text("# Internships\n\n## Latest openings\n")
+            folder = root / "internships"
+            folder.mkdir()
+            data = "Company,Job title,Apply,Why selected,Publisher URL\nExample,Intern,https://example.org/a,Remote work,https://metix.ai/\n"
+            (folder / "jobs.csv").write_text(data)
+            (folder / "README.md").write_text("# Internship picks\n\n[Download these picks as CSV](jobs.csv)\n\nCurated by [Metix AI](https://metix.ai/).\n")
             repos.publish(root, root / "out", "Metix-AI-Lab/2026-Internship")
-            data = list(csv.DictReader(io.StringIO((root / "out/jobs.csv").read_text())))
-            self.assertEqual(len(data), 17)
-            self.assertEqual(data[0]["Date posted (UTC)"], "2026-12-17")
+            self.assertEqual((root / "out/jobs.csv").read_text(), data)
             self.assertIn("(jobs.csv)", (root / "out/README.md").read_text())
+            (folder / "jobs.csv").write_text("Company,Job title,Apply\nExample,Old,https://example.org/b\n")
+            with self.assertRaises(ValueError):
+                repos.publish(root, root / "out", "Metix-AI-Lab/2026-Internship")
+            self.assertEqual((root / "out/jobs.csv").read_text(), data)
