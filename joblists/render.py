@@ -2,12 +2,9 @@ import csv
 import html
 import re
 
-from . import curation
+from . import brand, curation
 from .catalog import FIELDS, STAGES
 from .repositories import project_url
-
-PUBLISHER_URL = "https://metix.ai/"
-
 
 def md(text):
     text = html.escape(" ".join(str(text).split()), quote=False)
@@ -20,8 +17,9 @@ def link(label, url):
 
 def write(path, lines):
     path.parent.mkdir(parents=True, exist_ok=True)
-    body = "\n".join(lines).rstrip()
-    path.write_text(f"{body}\n\nCurated by [Metix AI]({PUBLISHER_URL}).\n", encoding="utf-8")
+    title, *content = lines
+    body = "\n".join([title, "", brand.WORDMARK, *content]).rstrip()
+    path.write_text(f"{body}\n\n{brand.CREDIT}\n", encoding="utf-8")
 
 
 def safe_cell(value):
@@ -41,7 +39,7 @@ def csv_table(path, picks, visa=False):
         writer.writerow([*fields, "Publisher URL"])
         for row in picks:
             values = [safe_cell(FIELDS[row[k]] if k == "field" else row[k]) for k in fields.values()]
-            writer.writerow([*values, PUBLISHER_URL])
+            writer.writerow([*values, brand.WEBSITE])
 
 
 def job_table(picks, visa=False):
@@ -65,7 +63,7 @@ def shortlist(root, title, picks, today, limit, navigation, scope, extra=(), vis
     count = "1 pick" if len(picks) == 1 else f"{len(picks)} picks"
     write(root / "README.md", [
         f"# {title}", "", navigation, "",
-        f"**{count}** · Employer publication dates **{curation.since(today)} to {today} UTC** · Up to {limit}, one per employer.", "",
+        f"**{count}** · Employer publication dates **{curation.since(today)} to {today} UTC** · Refreshed daily · Up to {limit}, one per employer.", "",
         scope, "", *job_table(picks, visa), "", "[Download these picks as CSV](jobs.csv)", *extra])
 
 
