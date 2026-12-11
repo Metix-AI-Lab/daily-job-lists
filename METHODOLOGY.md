@@ -1,6 +1,10 @@
-# How Metix selects job picks
+# How Metix AI selects job picks
+
+<a href="https://metix.ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://metix.ai/assets/img/metix-logo-white.png"><img src="https://metix.ai/assets/img/metix-logo.png" alt="Metix AI" width="150"></picture></a>
 
 [Job picks](README.md) · [Employer feed coverage](coverage.md) · [Source register](sources.csv)
+
+Metix AI Lab maintains these public lists for job seekers. Employers publish the openings and handle applications. If a listing has closed or a detail is wrong, [report it to the maintainers](https://github.com/Metix-AI-Lab/daily-job-lists/issues/new).
 
 ## Selection
 
