@@ -1,5 +1,7 @@
 # Source coverage
 
+<a href="https://metix.ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://metix.ai/assets/img/metix-logo-white.png"><img src="https://metix.ai/assets/img/metix-logo.png" alt="Metix AI" width="150"></picture></a>
+
 [Job picks](README.md) · [Selection rules](METHODOLOGY.md)
 
 **2026-12-11 UTC** · 129/129 feeds refreshed. The 34 field lists published 16 distinct picks.
@@ -43,7 +45,7 @@ Only postings verified in today's feed can appear. Coverage includes the total n
 | [CoreWeave](<https://job-boards.greenhouse.io/coreweave>) | greenhouse | Refreshed | 2026-12-11 | 330 |
 | [Coupang](<https://job-boards.greenhouse.io/coupang>) | greenhouse | Refreshed | 2026-12-11 | 669 |
 | [Coursera](<https://job-boards.greenhouse.io/coursera>) | greenhouse | Refreshed | 2026-12-11 | 45 |
-| [Databricks](<https://job-boards.greenhouse.io/databricks>) | greenhouse | Refreshed | 2026-12-11 | 807 |
+| [Databricks](<https://job-boards.greenhouse.io/databricks>) | greenhouse | Refreshed | 2026-12-11 | 808 |
 | [Datadog](<https://job-boards.greenhouse.io/datadog>) | greenhouse | Refreshed | 2026-12-11 | 396 |
 | [Decagon](<https://jobs.ashbyhq.com/decagon>) | ashby | Refreshed | 2026-12-11 | 89 |
 | [Deepgram](<https://jobs.ashbyhq.com/deepgram>) | ashby | Refreshed | 2026-12-11 | 41 |
@@ -86,7 +88,7 @@ Only postings verified in today's feed can appear. Coverage includes the total n
 | [Notion](<https://jobs.ashbyhq.com/notion>) | ashby | Refreshed | 2026-12-11 | 172 |
 | [Okta](<https://job-boards.greenhouse.io/okta>) | greenhouse | Refreshed | 2026-12-11 | 340 |
 | [OKX](<https://job-boards.greenhouse.io/okx>) | greenhouse | Refreshed | 2026-12-11 | 403 |
-| [OpenAI](<https://jobs.ashbyhq.com/openai>) | ashby | Refreshed | 2026-12-11 | 903 |
+| [OpenAI](<https://jobs.ashbyhq.com/openai>) | ashby | Refreshed | 2026-12-11 | 904 |
 | [PagerDuty](<https://job-boards.greenhouse.io/pagerduty>) | greenhouse | Refreshed | 2026-12-11 | 53 |
 | [Palantir Technologies](<https://jobs.lever.co/palantir>) | lever | Refreshed | 2026-12-11 | 309 |
 | [Pendo](<https://job-boards.greenhouse.io/pendo>) | greenhouse | Refreshed | 2026-12-11 | 21 |

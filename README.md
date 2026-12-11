@@ -1,8 +1,10 @@
 # Latest job picks by Metix AI
 
+<a href="https://metix.ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://metix.ai/assets/img/metix-logo-white.png"><img src="https://metix.ai/assets/img/metix-logo.png" alt="Metix AI" width="150"></picture></a>
+
 [Internships](https://github.com/Metix-AI-Lab/2026-Internship) · [New grad](new-grad/README.md) · [US H-1B jobs](https://github.com/Metix-AI-Lab/Daily-H1B-Jobs-In-Tech)
 
-**8 picks** · Employer publication dates **2026-12-09 to 2026-12-11 UTC** · Up to 8, one per employer.
+**8 picks** · Employer publication dates **2026-12-09 to 2026-12-11 UTC** · Refreshed daily · Up to 8, one per employer.
 
 Internships and new grad roles in the US and Canada. Each row highlights a detail from the employer’s posting.
 

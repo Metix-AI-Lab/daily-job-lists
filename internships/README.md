@@ -1,8 +1,10 @@
 # Internship picks
 
+<a href="https://metix.ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://metix.ai/assets/img/metix-logo-white.png"><img src="https://metix.ai/assets/img/metix-logo.png" alt="Metix AI" width="150"></picture></a>
+
 [All job lists](../README.md) · [Selection rules](../METHODOLOGY.md)
 
-**5 picks** · Employer publication dates **2026-12-09 to 2026-12-11 UTC** · Up to 8, one per employer.
+**5 picks** · Employer publication dates **2026-12-09 to 2026-12-11 UTC** · Refreshed daily · Up to 8, one per employer.
 
 US and Canada. The table starts with the newest employer publication date.
 
