@@ -6,6 +6,8 @@ from . import curation
 from .catalog import FIELDS, STAGES
 from .repositories import project_url
 
+PUBLISHER_URL = "https://metix.ai/"
+
 
 def md(text):
     text = html.escape(" ".join(str(text).split()), quote=False)
@@ -18,7 +20,8 @@ def link(label, url):
 
 def write(path, lines):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
+    body = "\n".join(lines).rstrip()
+    path.write_text(f"{body}\n\nCurated by [Metix AI]({PUBLISHER_URL}).\n", encoding="utf-8")
 
 
 def safe_cell(value):
@@ -35,9 +38,10 @@ def csv_table(path, picks, visa=False):
         fields.update({"Level": "level", "Sponsorship evidence": "evidence", "Evidence URL": "evidence_url"})
     with path.open("w", encoding="utf-8", newline="") as f:
         writer = csv.writer(f, lineterminator="\n")
-        writer.writerow(fields)
+        writer.writerow([*fields, "Publisher URL"])
         for row in picks:
-            writer.writerow(safe_cell(FIELDS[row[k]] if k == "field" else row[k]) for k in fields.values())
+            values = [safe_cell(FIELDS[row[k]] if k == "field" else row[k]) for k in fields.values()]
+            writer.writerow([*values, PUBLISHER_URL])
 
 
 def job_table(picks, visa=False):
@@ -82,7 +86,7 @@ def write_pages(root, rows, sources, current, failures, today):
             shortlist(root / stage / field, title, picks, today, curation.FIELD_LIMIT,
                       "[All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)",
                       "US and Canada. Open the job title to apply directly with the employer.",
-                      ["", "[Metix AI](https://metix.ai/) · [Report a correction](https://github.com/Metix-AI-Lab/daily-job-lists/issues/new)"])
+                      ["", "[Report a correction](https://github.com/Metix-AI-Lab/daily-job-lists/issues/new)"])
         field_picks = [r for field in FIELDS for r in fields[stage, field]]
         stage_picks = curation.select(field_picks, today, curation.INDEX_LIMIT)
         stage_rows = [f"| [{label}]({project_url(stage + '/' + field)}) | {len(fields[stage, field])} |"
@@ -106,7 +110,7 @@ def write_pages(root, rows, sources, current, failures, today):
               f"[Internships]({project_url('internships')}) · [New grad](new-grad/README.md) · [US H-1B jobs]({project_url('h1b')})",
               "Internships and new grad roles in the US and Canada. Each row highlights a detail from the employer’s posting.",
               [*directory(main_rows, ["Career field", "Internship picks", "New grad picks"]), "",
-               f"[Selection rules](METHODOLOGY.md) · [Employer feeds ({good}/{total} refreshed)](coverage.md) · [Metix AI](https://metix.ai/)"])
+               f"[Selection rules](METHODOLOGY.md) · [Employer feeds ({good}/{total} refreshed)](coverage.md)"])
 
     lines = ["# Source coverage", "", "[Job picks](README.md) · [Selection rules](METHODOLOGY.md)", "",
              f"**{today} UTC** · {good}/{total} feeds refreshed. The 34 field lists published {len(field_picks)} distinct picks.", "",
