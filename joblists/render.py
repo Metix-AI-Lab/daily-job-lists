@@ -71,6 +71,10 @@ def counts_line(today, counts, good, total):
             f"{good}/{total} employer feeds refreshed.")
 
 
+def job_count(n):
+    return f"{n} job" if n == 1 else f"{n} jobs"
+
+
 def write_pages(root, rows, sources, current, failures, today):
     start = (today - timedelta(days=6)).isoformat()
     visa_start = (today - timedelta(days=29)).isoformat()
@@ -127,8 +131,8 @@ def write_pages(root, rows, sources, current, failures, today):
         f"**Updated {today} UTC** · **{total_intern} internships** and **{total_grad} new grad openings** posted in the last 7 days.", "",
         f"[Internships](internships/README.md) · [New grad](new-grad/README.md) · [US H-1B jobs ({len(h1b)}, past 30 days)](h1b/README.md)", "",
         "## Browse by career field", "", "| Career field | Internships · 7 days | New grad · 7 days |", "| --- | ---: | ---: |",
-        *[f"| {name} | [{counts['internships'][slug]} jobs](internships/{slug}/README.md) | [{counts['new-grad'][slug]} jobs](new-grad/{slug}/README.md) |" for slug, name in FIELDS.items()],
-        "", "Each field has a complete, searchable CSV that includes older postings still listed by the employer.", "",
+        *[f"| {name} | [{job_count(counts['internships'][slug])}](internships/{slug}/README.md) | [{job_count(counts['new-grad'][slug])}](new-grad/{slug}/README.md) |" for slug, name in FIELDS.items()],
+        "", f"The complete tables contain **{sum(bool(r['stage']) for r in rows):,}** internship and entry-level postings, including older jobs still listed by the employer. Open any field to search its CSV.", "",
         "## Latest openings", "", *job_table(recent, limit=10), "",
         f"[Source coverage ({good}/{total} feeds refreshed)](coverage.md) · [How listings are selected](METHODOLOGY.md) · [Report a correction](https://github.com/Metix-AI-Lab/daily-job-lists/issues/new) · [Metix AI](https://metix.ai/)"])
     lines = ["# Source coverage", "", "[All job lists](README.md) · [Selection rules](METHODOLOGY.md)", "",
