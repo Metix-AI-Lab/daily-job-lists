@@ -43,8 +43,8 @@ A delayed feed can retain its previous UTC day’s records. Each CSV includes th
 | [CoreWeave](<https://job-boards.greenhouse.io/coreweave>) | greenhouse | Refreshed | 2026-12-11 | 330 |
 | [Coupang](<https://job-boards.greenhouse.io/coupang>) | greenhouse | Refreshed | 2026-12-11 | 669 |
 | [Coursera](<https://job-boards.greenhouse.io/coursera>) | greenhouse | Refreshed | 2026-12-11 | 45 |
-| [Databricks](<https://job-boards.greenhouse.io/databricks>) | greenhouse | Refreshed | 2026-12-11 | 816 |
-| [Datadog](<https://job-boards.greenhouse.io/datadog>) | greenhouse | Refreshed | 2026-12-11 | 386 |
+| [Databricks](<https://job-boards.greenhouse.io/databricks>) | greenhouse | Refreshed | 2026-12-11 | 817 |
+| [Datadog](<https://job-boards.greenhouse.io/datadog>) | greenhouse | Refreshed | 2026-12-11 | 396 |
 | [Decagon](<https://jobs.ashbyhq.com/decagon>) | ashby | Refreshed | 2026-12-11 | 89 |
 | [Deepgram](<https://jobs.ashbyhq.com/deepgram>) | ashby | Refreshed | 2026-12-11 | 41 |
 | [Dropbox](<https://job-boards.greenhouse.io/dropbox>) | greenhouse | Refreshed | 2026-12-11 | 93 |
@@ -85,7 +85,7 @@ A delayed feed can retain its previous UTC day’s records. Each CSV includes th
 | [NBCUniversal](<https://careers.smartrecruiters.com/NBCUniversal3>) | smartrecruiters | Refreshed | 2026-12-11 | 382 |
 | [Notion](<https://jobs.ashbyhq.com/notion>) | ashby | Refreshed | 2026-12-11 | 172 |
 | [Okta](<https://job-boards.greenhouse.io/okta>) | greenhouse | Refreshed | 2026-12-11 | 340 |
-| [OKX](<https://job-boards.greenhouse.io/okx>) | greenhouse | Refreshed | 2026-12-11 | 402 |
+| [OKX](<https://job-boards.greenhouse.io/okx>) | greenhouse | Refreshed | 2026-12-11 | 403 |
 | [OpenAI](<https://jobs.ashbyhq.com/openai>) | ashby | Refreshed | 2026-12-11 | 901 |
 | [PagerDuty](<https://job-boards.greenhouse.io/pagerduty>) | greenhouse | Refreshed | 2026-12-11 | 53 |
 | [Palantir Technologies](<https://jobs.lever.co/palantir>) | lever | Refreshed | 2026-12-11 | 309 |
