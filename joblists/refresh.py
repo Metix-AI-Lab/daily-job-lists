@@ -5,20 +5,22 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from urllib.error import HTTPError
 
-from . import catalog, feeds, render
+from . import catalog, curation, feeds, render
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def rows_for(source, postings, today, cases):
+def rows_for(source, postings, today, cases, read_details=None):
     rows = {}
     check_date = today.isoformat()
-    visa_start = (today - timedelta(days=29)).isoformat()
+    cutoff = curation.since(today)
     for job in postings:
-        if not job.title or not job.url or not job.posted or job.posted > check_date:
+        if not job.title or not job.url or not cutoff <= job.posted <= check_date:
             continue
-        if (job.deadline and job.deadline < check_date) or catalog.POOL.search(job.title):
+        if ((job.deadline and job.deadline < check_date) or catalog.POOL.search(job.title)
+                or curation.UNPAID.search(job.title)):
             continue
         places = []
         for label, stated_country in job.locations:
@@ -31,15 +33,28 @@ def rows_for(source, postings, today, cases):
             continue
         us_places = list(dict.fromkeys(label for label, country in places if country == "US"))
         evidence = None
-        if us_places and job.posted >= visa_start and family in catalog.H1B_FIELDS:
+        if us_places and family in catalog.H1B_FIELDS:
             evidence = catalog.sponsor_evidence(job.description, job.url, source.key, family, job.title, today, cases)
         if not stage and not evidence:
             continue
+        if stage == 'new-grad' and not catalog.GRAD.search(job.title) and not evidence:
+            continue
+        pay = job.pay
+        if read_details and not pay and source.provider in {'greenhouse', 'smartrecruiters'}:
+            try:
+                pay = feeds.detail_pay(source, job, read_details)
+            except HTTPError as exc:
+                if exc.code in (404, 410):
+                    continue
+            except (OSError, ValueError):
+                # The employer board still lists the job. An unavailable pay
+                # detail supplies no pay signal; other stated benefits can qualify.
+                pass
         location = " / ".join(dict.fromkeys(label for label, _ in places))
         rows[job.id] = {"id": source.key + "/" + job.id, "company": job.company or source.employer,
                         "company_url": source.careers, "title": job.title, "url": job.url,
                         "location": location, "us_location": " / ".join(us_places), "posted": job.posted,
-                        "mode": catalog.work_model(job.mode, location), "field": family, "stage": stage or "",
+                        "mode": catalog.work_model(job.mode, location), "pay": pay, "field": family, "stage": stage or "",
                         "level": catalog.level_of(job.title, stage, job.level), "deadline": job.deadline,
                         "evidence": evidence[0] if evidence else "", "evidence_url": evidence[1] if evidence else ""}
     return sorted(rows.values(), key=lambda r: r["id"])
@@ -56,7 +71,7 @@ def read_cases():
 def collect(source, today, cases):
     try:
         items = feeds.postings(source)
-        normalized = rows_for(source, items, today, cases)
+        normalized = rows_for(source, items, today, cases, feeds.fetch_json)
         return source.key, {"checked": today.isoformat(), "listed": len(items), "jobs": normalized}, ""
     except Exception as exc:
         # A whole board is the retry unit, including every SmartRecruiters page.
