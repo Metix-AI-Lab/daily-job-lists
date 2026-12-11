@@ -1,0 +1,129 @@
+# Source coverage
+
+[All job lists](README.md) · [Selection rules](METHODOLOGY.md)
+
+On 2026-12-11 UTC, 119 of 119 configured employer feeds refreshed. 146 unique early-career postings qualified for the seven-day boards.
+
+A delayed feed can retain its previous UTC day’s records. Each CSV includes the last successful check for each posting. An unavailable feed contributes no older records.
+
+| Employer | ATS | Feed status | Last checked (UTC) | Listings in feed |
+| --- | --- | --- | --- | ---: |
+| [Abridge](<https://jobs.ashbyhq.com/abridge>) | ashby | Refreshed | 2026-12-11 | 34 |
+| [Adyen](<https://job-boards.greenhouse.io/adyen>) | greenhouse | Refreshed | 2026-12-11 | 233 |
+| [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | smartrecruiters | Refreshed | 2026-12-11 | 2261 |
+| [Affirm](<https://job-boards.greenhouse.io/affirm>) | greenhouse | Refreshed | 2026-12-11 | 219 |
+| [Agoda](<https://job-boards.greenhouse.io/agoda>) | greenhouse | Refreshed | 2026-12-11 | 313 |
+| [Alarm.com](<https://job-boards.greenhouse.io/alarmcom>) | greenhouse | Refreshed | 2026-12-11 | 88 |
+| [Anchorage Digital](<https://jobs.lever.co/anchorage>) | lever | Refreshed | 2026-12-11 | 10 |
+| [Anduril Industries](<https://job-boards.greenhouse.io/andurilindustries>) | greenhouse | Refreshed | 2026-12-11 | 2642 |
+| [Anthropic](<https://job-boards.greenhouse.io/anthropic>) | greenhouse | Refreshed | 2026-12-11 | 703 |
+| [Appian](<https://job-boards.greenhouse.io/appian>) | greenhouse | Refreshed | 2026-12-11 | 148 |
+| [Asana](<https://job-boards.greenhouse.io/asana>) | greenhouse | Refreshed | 2026-12-11 | 113 |
+| [Ashby](<https://jobs.ashbyhq.com/ashby>) | ashby | Refreshed | 2026-12-11 | 68 |
+| [Baseten](<https://jobs.ashbyhq.com/baseten>) | ashby | Refreshed | 2026-12-11 | 111 |
+| [Binance](<https://jobs.lever.co/binance>) | lever | Refreshed | 2026-12-11 | 4 |
+| [Bosch](<https://careers.smartrecruiters.com/BoschGroup>) | smartrecruiters | Refreshed | 2026-12-11 | 315 |
+| [Braze](<https://job-boards.greenhouse.io/braze>) | greenhouse | Refreshed | 2026-12-11 | 386 |
+| [Brex](<https://job-boards.greenhouse.io/brex>) | greenhouse | Refreshed | 2026-12-11 | 278 |
+| [Carta](<https://job-boards.greenhouse.io/carta>) | greenhouse | Refreshed | 2026-12-11 | 67 |
+| [Celonis](<https://job-boards.greenhouse.io/celonis>) | greenhouse | Refreshed | 2026-12-11 | 246 |
+| [Checkr](<https://job-boards.greenhouse.io/checkr>) | greenhouse | Refreshed | 2026-12-11 | 36 |
+| [Chime](<https://job-boards.greenhouse.io/chime>) | greenhouse | Refreshed | 2026-12-11 | 75 |
+| [City and County of San Francisco](<https://careers.smartrecruiters.com/CityAndCountyOfSanFrancisco>) | smartrecruiters | Refreshed | 2026-12-11 | 0 |
+| [City of Philadelphia](<https://careers.smartrecruiters.com/CityofPhiladelphia>) | smartrecruiters | Refreshed | 2026-12-11 | 75 |
+| [Clay Labs](<https://jobs.ashbyhq.com/claylabs>) | ashby | Refreshed | 2026-12-11 | 60 |
+| [Cloudflare](<https://job-boards.greenhouse.io/cloudflare>) | greenhouse | Refreshed | 2026-12-11 | 552 |
+| [Cockroach Labs](<https://job-boards.greenhouse.io/cockroachlabs>) | greenhouse | Refreshed | 2026-12-11 | 7 |
+| [Cognition](<https://jobs.ashbyhq.com/cognition>) | ashby | Refreshed | 2026-12-11 | 136 |
+| [Cohere](<https://jobs.ashbyhq.com/cohere>) | ashby | Refreshed | 2026-12-11 | 110 |
+| [Coinbase](<https://job-boards.greenhouse.io/coinbase>) | greenhouse | Refreshed | 2026-12-11 | 251 |
+| [Consensys](<https://job-boards.greenhouse.io/consensys>) | greenhouse | Refreshed | 2026-12-11 | 10 |
+| [CoreWeave](<https://job-boards.greenhouse.io/coreweave>) | greenhouse | Refreshed | 2026-12-11 | 330 |
+| [Coupang](<https://job-boards.greenhouse.io/coupang>) | greenhouse | Refreshed | 2026-12-11 | 669 |
+| [Coursera](<https://job-boards.greenhouse.io/coursera>) | greenhouse | Refreshed | 2026-12-11 | 45 |
+| [Databricks](<https://job-boards.greenhouse.io/databricks>) | greenhouse | Refreshed | 2026-12-11 | 816 |
+| [Datadog](<https://job-boards.greenhouse.io/datadog>) | greenhouse | Refreshed | 2026-12-11 | 386 |
+| [Decagon](<https://jobs.ashbyhq.com/decagon>) | ashby | Refreshed | 2026-12-11 | 89 |
+| [Deepgram](<https://jobs.ashbyhq.com/deepgram>) | ashby | Refreshed | 2026-12-11 | 41 |
+| [Dropbox](<https://job-boards.greenhouse.io/dropbox>) | greenhouse | Refreshed | 2026-12-11 | 93 |
+| [Duolingo](<https://job-boards.greenhouse.io/duolingo>) | greenhouse | Refreshed | 2026-12-11 | 64 |
+| [Elastic](<https://job-boards.greenhouse.io/elastic>) | greenhouse | Refreshed | 2026-12-11 | 339 |
+| [ElevenLabs](<https://jobs.ashbyhq.com/elevenlabs>) | ashby | Refreshed | 2026-12-11 | 83 |
+| [Epic Games](<https://job-boards.greenhouse.io/epicgames>) | greenhouse | Refreshed | 2026-12-11 | 106 |
+| [Fastly](<https://job-boards.greenhouse.io/fastly>) | greenhouse | Refreshed | 2026-12-11 | 49 |
+| [Figma](<https://job-boards.greenhouse.io/figma>) | greenhouse | Refreshed | 2026-12-11 | 150 |
+| [Fireblocks](<https://job-boards.greenhouse.io/fireblocks>) | greenhouse | Refreshed | 2026-12-11 | 36 |
+| [Fivetran](<https://job-boards.greenhouse.io/fivetran>) | greenhouse | Refreshed | 2026-12-11 | 177 |
+| [Formlabs](<https://job-boards.greenhouse.io/formlabs>) | greenhouse | Refreshed | 2026-12-11 | 279 |
+| [GitLab](<https://job-boards.greenhouse.io/gitlab>) | greenhouse | Refreshed | 2026-12-11 | 232 |
+| [Glean](<https://job-boards.greenhouse.io/gleanwork>) | greenhouse | Refreshed | 2026-12-11 | 110 |
+| [Gusto](<https://job-boards.greenhouse.io/gusto>) | greenhouse | Refreshed | 2026-12-11 | 84 |
+| [Harvey](<https://jobs.ashbyhq.com/harvey>) | ashby | Refreshed | 2026-12-11 | 343 |
+| [ID.me](<https://job-boards.greenhouse.io/idme>) | greenhouse | Refreshed | 2026-12-11 | 39 |
+| [Instacart](<https://job-boards.greenhouse.io/instacart>) | greenhouse | Refreshed | 2026-12-11 | 111 |
+| [Intercom](<https://job-boards.greenhouse.io/intercom>) | greenhouse | Refreshed | 2026-12-11 | 135 |
+| [Jump Trading](<https://job-boards.greenhouse.io/jumptrading>) | greenhouse | Refreshed | 2026-12-11 | 74 |
+| [Kaseya](<https://job-boards.greenhouse.io/kaseya>) | greenhouse | Refreshed | 2026-12-11 | 78 |
+| [KIPP](<https://careers.smartrecruiters.com/KIPP>) | smartrecruiters | Refreshed | 2026-12-11 | 659 |
+| [Klaviyo](<https://job-boards.greenhouse.io/klaviyo>) | greenhouse | Refreshed | 2026-12-11 | 128 |
+| [LangChain](<https://jobs.ashbyhq.com/langchain>) | ashby | Refreshed | 2026-12-11 | 106 |
+| [Lattice](<https://job-boards.greenhouse.io/lattice>) | greenhouse | Refreshed | 2026-12-11 | 6 |
+| [LaunchDarkly](<https://job-boards.greenhouse.io/launchdarkly>) | greenhouse | Refreshed | 2026-12-11 | 34 |
+| [Linear](<https://jobs.ashbyhq.com/linear>) | ashby | Refreshed | 2026-12-11 | 31 |
+| [LiveKit](<https://jobs.ashbyhq.com/livekit>) | ashby | Refreshed | 2026-12-11 | 33 |
+| [Lyft](<https://job-boards.greenhouse.io/lyft>) | greenhouse | Refreshed | 2026-12-11 | 144 |
+| [Mercor](<https://jobs.ashbyhq.com/mercor>) | ashby | Refreshed | 2026-12-11 | 100 |
+| [Mercury](<https://job-boards.greenhouse.io/mercury>) | greenhouse | Refreshed | 2026-12-11 | 64 |
+| [Mixpanel](<https://job-boards.greenhouse.io/mixpanel>) | greenhouse | Refreshed | 2026-12-11 | 43 |
+| [Modal](<https://jobs.ashbyhq.com/modal>) | ashby | Refreshed | 2026-12-11 | 63 |
+| [MongoDB](<https://job-boards.greenhouse.io/mongodb>) | greenhouse | Refreshed | 2026-12-11 | 443 |
+| [NBCUniversal](<https://careers.smartrecruiters.com/NBCUniversal3>) | smartrecruiters | Refreshed | 2026-12-11 | 382 |
+| [Notion](<https://jobs.ashbyhq.com/notion>) | ashby | Refreshed | 2026-12-11 | 172 |
+| [Okta](<https://job-boards.greenhouse.io/okta>) | greenhouse | Refreshed | 2026-12-11 | 341 |
+| [OKX](<https://job-boards.greenhouse.io/okx>) | greenhouse | Refreshed | 2026-12-11 | 402 |
+| [OpenAI](<https://jobs.ashbyhq.com/openai>) | ashby | Refreshed | 2026-12-11 | 901 |
+| [PagerDuty](<https://job-boards.greenhouse.io/pagerduty>) | greenhouse | Refreshed | 2026-12-11 | 53 |
+| [Palantir Technologies](<https://jobs.lever.co/palantir>) | lever | Refreshed | 2026-12-11 | 309 |
+| [Pendo](<https://job-boards.greenhouse.io/pendo>) | greenhouse | Refreshed | 2026-12-11 | 21 |
+| [Perplexity](<https://jobs.ashbyhq.com/perplexity>) | ashby | Refreshed | 2026-12-11 | 146 |
+| [Pinecone](<https://jobs.ashbyhq.com/pinecone>) | ashby | Refreshed | 2026-12-11 | 9 |
+| [Pinterest](<https://job-boards.greenhouse.io/pinterest>) | greenhouse | Refreshed | 2026-12-11 | 131 |
+| [Point72](<https://job-boards.greenhouse.io/point72>) | greenhouse | Refreshed | 2026-12-11 | 199 |
+| [Publicis Groupe](<https://careers.smartrecruiters.com/PublicisGroupe>) | smartrecruiters | Refreshed | 2026-12-11 | 0 |
+| [Pure Storage](<https://job-boards.greenhouse.io/purestorage>) | greenhouse | Refreshed | 2026-12-11 | 451 |
+| [Ramp](<https://jobs.ashbyhq.com/ramp>) | ashby | Refreshed | 2026-12-11 | 185 |
+| [Red Bull](<https://careers.smartrecruiters.com/RedBull>) | smartrecruiters | Refreshed | 2026-12-11 | 428 |
+| [Reddit](<https://job-boards.greenhouse.io/reddit>) | greenhouse | Refreshed | 2026-12-11 | 176 |
+| [Relativity Space](<https://job-boards.greenhouse.io/relativity>) | greenhouse | Refreshed | 2026-12-11 | 404 |
+| [Resend](<https://jobs.ashbyhq.com/resend>) | ashby | Refreshed | 2026-12-11 | 9 |
+| [Riot Games](<https://job-boards.greenhouse.io/riotgames>) | greenhouse | Refreshed | 2026-12-11 | 194 |
+| [Ripple](<https://job-boards.greenhouse.io/ripple>) | greenhouse | Refreshed | 2026-12-11 | 98 |
+| [Robinhood](<https://job-boards.greenhouse.io/robinhood>) | greenhouse | Refreshed | 2026-12-11 | 188 |
+| [Roblox](<https://job-boards.greenhouse.io/roblox>) | greenhouse | Refreshed | 2026-12-11 | 257 |
+| [Rubrik](<https://job-boards.greenhouse.io/rubrik>) | greenhouse | Refreshed | 2026-12-11 | 234 |
+| [Samsara](<https://job-boards.greenhouse.io/samsara>) | greenhouse | Refreshed | 2026-12-11 | 309 |
+| [Scale AI](<https://job-boards.greenhouse.io/scaleai>) | greenhouse | Refreshed | 2026-12-11 | 161 |
+| [Sentry](<https://jobs.ashbyhq.com/sentry>) | ashby | Refreshed | 2026-12-11 | 39 |
+| [ServiceNow](<https://careers.smartrecruiters.com/ServiceNow>) | smartrecruiters | Refreshed | 2026-12-11 | 1 |
+| [Sia](<https://careers.smartrecruiters.com/SiaPartners>) | smartrecruiters | Refreshed | 2026-12-11 | 0 |
+| [Sierra](<https://jobs.ashbyhq.com/sierra>) | ashby | Refreshed | 2026-12-11 | 198 |
+| [SoFi](<https://job-boards.greenhouse.io/sofi>) | greenhouse | Refreshed | 2026-12-11 | 58 |
+| [SpaceX](<https://job-boards.greenhouse.io/spacex>) | greenhouse | Refreshed | 2026-12-11 | 3468 |
+| [Sprout Social](<https://job-boards.greenhouse.io/sproutsocial>) | greenhouse | Refreshed | 2026-12-11 | 27 |
+| [Squarespace](<https://job-boards.greenhouse.io/squarespace>) | greenhouse | Refreshed | 2026-12-11 | 23 |
+| [Stripe](<https://job-boards.greenhouse.io/stripe>) | greenhouse | Refreshed | 2026-12-11 | 726 |
+| [Supabase](<https://jobs.ashbyhq.com/supabase>) | ashby | Refreshed | 2026-12-11 | 80 |
+| [Toast](<https://job-boards.greenhouse.io/toast>) | greenhouse | Refreshed | 2026-12-11 | 279 |
+| [Tower Research Capital](<https://job-boards.greenhouse.io/towerresearchcapital>) | greenhouse | Refreshed | 2026-12-11 | 90 |
+| [Turner &amp; Townsend](<https://careers.smartrecruiters.com/TurnerTownsend>) | smartrecruiters | Refreshed | 2026-12-11 | 1048 |
+| [Twilio](<https://job-boards.greenhouse.io/twilio>) | greenhouse | Refreshed | 2026-12-11 | 110 |
+| [Ubisoft](<https://careers.smartrecruiters.com/Ubisoft2>) | smartrecruiters | Refreshed | 2026-12-11 | 103 |
+| [Uncommon Schools](<https://careers.smartrecruiters.com/UncommonSchools>) | smartrecruiters | Refreshed | 2026-12-11 | 124 |
+| [Vanta](<https://jobs.ashbyhq.com/vanta>) | ashby | Refreshed | 2026-12-11 | 50 |
+| [Vercel](<https://job-boards.greenhouse.io/vercel>) | greenhouse | Refreshed | 2026-12-11 | 78 |
+| [Verkada](<https://job-boards.greenhouse.io/verkada>) | greenhouse | Refreshed | 2026-12-11 | 350 |
+| [Visa](<https://careers.smartrecruiters.com/Visa>) | smartrecruiters | Refreshed | 2026-12-11 | 0 |
+| [Western Digital](<https://careers.smartrecruiters.com/WesternDigital>) | smartrecruiters | Refreshed | 2026-12-11 | 91 |
+| [WRITER](<https://jobs.ashbyhq.com/writer>) | ashby | Refreshed | 2026-12-11 | 49 |
+| [Zoox](<https://jobs.lever.co/zoox>) | lever | Refreshed | 2026-12-11 | 253 |
+| [Zscaler](<https://job-boards.greenhouse.io/zscaler>) | greenhouse | Refreshed | 2026-12-11 | 353 |
