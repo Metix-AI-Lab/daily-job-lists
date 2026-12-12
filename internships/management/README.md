@@ -4,13 +4,11 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**1 pick** · Employer publication dates **2026-12-09 to 2026-12-11 UTC** · Refreshed daily · Up to 3, one per employer.
+**0 picks** · Employer publication dates **2026-12-10 to 2026-12-12 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
-| --- | --- | --- | --- | --- |
-| 2026-12-09 | [AbbVie](<https://careers.smartrecruiters.com/AbbVie>) | [2027 Technical Operations Intern - Drug Product Pilot Plant](<https://jobs.smartrecruiters.com/AbbVie/3743990017340236>) | North Chicago, IL, United States | USD 21 to 37.8/hour |
+No qualifying picks for these dates. Check back after the next daily refresh.
 
 [Download these picks as CSV](jobs.csv)
 

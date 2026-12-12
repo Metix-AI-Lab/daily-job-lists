@@ -4,14 +4,14 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**2 picks** · Employer publication dates **2026-12-09 to 2026-12-11 UTC** · Refreshed daily · Up to 3, one per employer.
+**2 picks** · Employer publication dates **2026-12-10 to 2026-12-12 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
-| 2026-12-10 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Construction Intern - AECOM Hunt](<https://jobs.smartrecruiters.com/AECOM2/744000166486400>) | Philadelphia, PA, United States | USD 21 to 28/hour |
-| 2026-12-09 | [AbbVie](<https://careers.smartrecruiters.com/AbbVie>) | [2027 Analytical R&amp;D Intern - Peptide Analytical Science (PhD)](<https://jobs.smartrecruiters.com/AbbVie/3743990017350026>) | North Chicago, IL, United States | USD 58,656 to 103,500/year |
+| 2026-12-11 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Civil Engineering Intern](<https://jobs.smartrecruiters.com/AECOM2/744000166733920>) | Grand Rapids, MI, United States | USD 18.05 to 24.82/hour |
+| 2026-12-11 | [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Scientist](<https://jobs.smartrecruiters.com/Eurofins/744000166732949>) | San Diego, CA, United States | USD 64,000 to 67,000/year |
 
 [Download these picks as CSV](jobs.csv)
 

@@ -4,11 +4,13 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**0 picks** · Employer publication dates **2026-12-09 to 2026-12-11 UTC** · Refreshed daily · Up to 3, one per employer.
+**1 pick** · Employer publication dates **2026-12-10 to 2026-12-12 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-No qualifying picks for these dates. Check back after the next daily refresh.
+| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
+| --- | --- | --- | --- | --- |
+| 2026-12-11 | [Formlabs](<https://job-boards.greenhouse.io/formlabs>) | [Industrial Design Intern (Summer 2027)](<https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744>) | Somerville, MA | USD 1,350 to 1,675/week |
 
 [Download these picks as CSV](jobs.csv)
 

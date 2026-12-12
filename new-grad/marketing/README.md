@@ -4,11 +4,13 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**0 picks** · Employer publication dates **2026-12-09 to 2026-12-11 UTC** · Refreshed daily · Up to 3, one per employer.
+**1 pick** · Employer publication dates **2026-12-10 to 2026-12-12 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-No qualifying picks for these dates. Check back after the next daily refresh.
+| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
+| --- | --- | --- | --- | --- |
+| 2026-12-11 | [Affirm](<https://job-boards.greenhouse.io/affirm>) | [Social Media Specialist - Community, Early Career (SF)](<https://job-boards.greenhouse.io/affirm/jobs/8228810003>) | San Francisco, California, United States | Explicit graduate or early-career opening |
 
 [Download these picks as CSV](jobs.csv)
 
