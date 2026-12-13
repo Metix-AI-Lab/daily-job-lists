@@ -4,7 +4,7 @@
 
 [All job lists](../README.md) · [Selection rules](../METHODOLOGY.md)
 
-**8 picks** · Employer publication dates **2026-12-10 to 2026-12-12 UTC** · Refreshed daily · Up to 8, one per employer.
+**6 picks** · Employer publication dates **2026-12-11 to 2026-12-13 UTC** · Refreshed daily · Up to 8, one per employer.
 
 US and Canada. The table starts with the newest employer publication date.
 
@@ -16,8 +16,6 @@ US and Canada. The table starts with the newest employer publication date.
 | 2026-12-11 | [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Scientist I (GCMS) - Environment Testing](<https://jobs.smartrecruiters.com/Eurofins/744000166550969>) | South Bend, IN, United States | USD 20.15 to 27/hour |
 | 2026-12-11 | [Affirm](<https://job-boards.greenhouse.io/affirm>) | [Social Media Specialist - Community, Early Career (SF)](<https://job-boards.greenhouse.io/affirm/jobs/8228810003>) | San Francisco, California, United States | Explicit graduate or early-career opening |
 | 2026-12-11 | [SpaceX](<https://job-boards.greenhouse.io/spacex>) | [New Graduate Software Engineer (Starshield)](<https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002>) | Hawthorne, CA | Explicit graduate or early-career opening |
-| 2026-12-10 | [NBCUniversal](<https://careers.smartrecruiters.com/NBCUniversal3>) | [Jr. Software Engineer](<https://jobs.smartrecruiters.com/NBCUniversal3/744000166544661>) | Universal City, CALIFORNIA, United States | USD 62,000 to 80,000/year |
-| 2026-12-10 | [Relativity Space](<https://job-boards.greenhouse.io/relativity>) | [Fluids Subassemblies Manufacturing Engineer I](<https://boards.greenhouse.io/relativity/jobs/8981559002?gh_jid=8981559002>) | Long Beach, California, United States | Pay disclosed |
 
 [Download these picks as CSV](jobs.csv)
 
@@ -26,11 +24,11 @@ US and Canada. The table starts with the newest employer publication date.
 
 | Career field | Picks in field |
 | --- | --- |
-| [Software Engineering](https://github.com/Metix-AI-Lab/2026-Software-Engineer-New-Grad) | 2 |
+| [Software Engineering](https://github.com/Metix-AI-Lab/2026-Software-Engineer-New-Grad) | 1 |
 | [Data Analysis & Science](https://github.com/Metix-AI-Lab/2026-Data-Analysis-New-Grad) | 1 |
 | [Business Analysis](https://github.com/Metix-AI-Lab/2026-Business-Analyst-New-Grad) | 0 |
 | [Management & Operations](https://github.com/Metix-AI-Lab/2026-Management-New-Grad) | 0 |
-| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) | 3 |
+| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) | 2 |
 | [Creative & Design](https://github.com/Metix-AI-Lab/2026-Design-New-Grad) | 1 |
 | [Product Management](https://github.com/Metix-AI-Lab/2026-Product-Management-New-Grad) | 0 |
 | [Sales & Business Development](https://github.com/Metix-AI-Lab/2026-Sales-New-Grad) | 0 |
