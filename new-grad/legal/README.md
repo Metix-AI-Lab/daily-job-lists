@@ -4,7 +4,7 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**0 picks** · Employer publication dates **2026-12-11 to 2026-12-13 UTC** · Refreshed daily · Up to 3, one per employer.
+**0 picks** · Employer publication dates **2026-12-12 to 2026-12-14 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 

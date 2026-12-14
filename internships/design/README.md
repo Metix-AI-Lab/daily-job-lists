@@ -4,13 +4,13 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**1 pick** · Employer publication dates **2026-12-11 to 2026-12-13 UTC** · Refreshed daily · Up to 3, one per employer.
+**1 pick** · Employer publication dates **2026-12-12 to 2026-12-14 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
-| 2026-12-11 | [Formlabs](<https://job-boards.greenhouse.io/formlabs>) | [Industrial Design Intern (Summer 2027)](<https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744>) | Somerville, MA | USD 1,350 to 1,675/week |
+| 2026-12-14 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Design Intern – CalPoly LA-Metro](<https://jobs.smartrecruiters.com/AECOM2/744000166978565>) | Los Angeles, CA, United States | USD 27 to 30/hour |
 
 [Download these picks as CSV](jobs.csv)
 
