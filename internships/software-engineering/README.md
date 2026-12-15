@@ -4,11 +4,13 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**0 picks** · Employer publication dates **2026-12-12 to 2026-12-14 UTC** · Refreshed daily · Up to 3, one per employer.
+**1 pick** · Employer publication dates **2026-12-13 to 2026-12-15 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-No qualifying picks for these dates. Check back after the next daily refresh.
+| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
+| --- | --- | --- | --- | --- |
+| 2026-12-15 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [IT Intern](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017447536>) | New York City, NY, United States | Pay disclosed |
 
 [Download these picks as CSV](jobs.csv)
 
