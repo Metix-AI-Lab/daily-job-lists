@@ -4,15 +4,16 @@
 
 [All job lists](../README.md) · [Selection rules](../METHODOLOGY.md)
 
-**4 picks** · Employer publication dates **2026-12-13 to 2026-12-15 UTC** · Refreshed daily · Up to 8, one per employer.
+**5 picks** · Employer publication dates **2026-12-14 to 2026-12-16 UTC** · Refreshed daily · Up to 8, one per employer.
 
 US and Canada. The table starts with the newest employer publication date.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Junior CADD Technician](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017476716>) | New York City, NY, United States | Pay disclosed |
+| 2026-12-15 | [Roblox](<https://job-boards.greenhouse.io/roblox>) | [\[2027\] Engine Software Engineer, Early Career](<https://careers.roblox.com/jobs/8435831?gh_jid=8435831>) | San Mateo, CA, United States | USD 153,000/year · Explicit graduate or early-career opening |
 | 2026-12-15 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Entry Level Air Quality Scientist](<https://jobs.smartrecruiters.com/AECOM2/744000167246689>) | Austin, TX, United States | USD 48,000 to 55,000/year |
-| 2026-12-15 | [SGS](<https://careers.smartrecruiters.com/SGS>) | [Junior Field Technician- Night Shift](<https://jobs.smartrecruiters.com/SGS/744000167253191>) | Portland, OR, United States | USD 18 to 19/hour |
-| 2026-12-14 | [AbbVie](<https://careers.smartrecruiters.com/AbbVie>) | [Scientist I - Bioassay Automation, Biologics Analytical R&amp;D](<https://jobs.smartrecruiters.com/AbbVie/3743990017436904>) | Irvine, CA, United States | USD 75,000 to 142,500/year |
+| 2026-12-15 | [Relativity Space](<https://job-boards.greenhouse.io/relativity>) | [Manufacturing Test Engineer I, Vehicle Integration](<https://boards.greenhouse.io/relativity/jobs/8987558002?gh_jid=8987558002>) | Long Beach, California, United States | Pay disclosed |
 | 2026-12-14 | [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Entry Level Laboratory Logistics - Multiple Shift Available](<https://jobs.smartrecruiters.com/Eurofins/744000166948486>) | Lancaster, PA, United States | USD 17.75 to 20.35/hour |
 
 [Download these picks as CSV](jobs.csv)
@@ -22,7 +23,7 @@ US and Canada. The table starts with the newest employer publication date.
 
 | Career field | Picks in field |
 | --- | --- |
-| [Software Engineering](https://github.com/Metix-AI-Lab/2026-Software-Engineer-New-Grad) | 0 |
+| [Software Engineering](https://github.com/Metix-AI-Lab/2026-Software-Engineer-New-Grad) | 1 |
 | [Data Analysis & Science](https://github.com/Metix-AI-Lab/2026-Data-Analysis-New-Grad) | 0 |
 | [Business Analysis](https://github.com/Metix-AI-Lab/2026-Business-Analyst-New-Grad) | 0 |
 | [Management & Operations](https://github.com/Metix-AI-Lab/2026-Management-New-Grad) | 2 |
