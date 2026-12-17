@@ -4,7 +4,7 @@
 
 [All job lists](../README.md) · [H-1B evidence rules](../METHODOLOGY.md#h-1b-evidence)
 
-**0 picks** · Employer publication dates **2026-12-14 to 2026-12-16 UTC** · Refreshed daily · Up to 3, one per employer.
+**0 picks** · Employer publication dates **2026-12-15 to 2026-12-17 UTC** · Refreshed daily · Up to 3, one per employer.
 
 The evidence link opens the employer’s statement or a matching historical LCA. When only a filing is available, ask the employer about this opening.
 

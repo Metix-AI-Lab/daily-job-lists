@@ -4,14 +4,13 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**2 picks** · Employer publication dates **2026-12-14 to 2026-12-16 UTC** · Refreshed daily · Up to 3, one per employer.
+**1 pick** · Employer publication dates **2026-12-15 to 2026-12-17 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
-| 2026-12-14 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Project Controls Analyst I](<https://jobs.smartrecruiters.com/AECOM2/744000166957620>) | San Diego, CA, United States | USD 70,304 to 90,000/year |
-| 2026-12-14 | [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Entry Level Laboratory Logistics - Multiple Shift Available](<https://jobs.smartrecruiters.com/Eurofins/744000166948486>) | Lancaster, PA, United States | USD 17.75 to 20.35/hour |
+| 2026-12-16 | [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Facilities Associate I](<https://jobs.smartrecruiters.com/Eurofins/744000167536959>) | Fremont, CA, United States | USD 31.25 to 36.06/hour |
 
 [Download these picks as CSV](jobs.csv)
 
