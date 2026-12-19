@@ -4,13 +4,11 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**1 pick** · Employer publication dates **2026-12-16 to 2026-12-18 UTC** · Refreshed daily · Up to 3, one per employer.
+**0 picks** · Employer publication dates **2026-12-17 to 2026-12-19 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
-| --- | --- | --- | --- | --- |
-| 2026-12-16 | [Turner &amp; Townsend](<https://careers.smartrecruiters.com/TurnerTownsend>) | [Advisory Co-op/Intern](<https://jobs.smartrecruiters.com/TurnerTownsend/744000167519609>) | Toronto, Canada, Canada | Co-op placement |
+No qualifying picks for these dates. Check back after the next daily refresh.
 
 [Download these picks as CSV](jobs.csv)
 

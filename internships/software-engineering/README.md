@@ -4,11 +4,14 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**0 picks** · Employer publication dates **2026-12-16 to 2026-12-18 UTC** · Refreshed daily · Up to 3, one per employer.
+**2 picks** · Employer publication dates **2026-12-17 to 2026-12-19 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-No qualifying picks for these dates. Check back after the next daily refresh.
+| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
+| --- | --- | --- | --- | --- |
+| 2026-12-18 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Project Support Intern](<https://jobs.smartrecruiters.com/AECOM2/744000167898229>) | Austin, TX, United States | USD 16.05 to 25/hour |
+| 2026-12-18 | [Rubrik Job Board](<https://job-boards.greenhouse.io/rubrik>) | [Software Engineering Intern, Summer 2027](<https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334>) | Palo Alto, CA | Pay disclosed |
 
 [Download these picks as CSV](jobs.csv)
 

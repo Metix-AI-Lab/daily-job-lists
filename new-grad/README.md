@@ -4,18 +4,16 @@
 
 [All job lists](../README.md) · [Selection rules](../METHODOLOGY.md)
 
-**6 picks** · Employer publication dates **2026-12-16 to 2026-12-18 UTC** · Refreshed daily · Up to 8, one per employer.
+**4 picks** · Employer publication dates **2026-12-17 to 2026-12-19 UTC** · Refreshed daily · Up to 8, one per employer.
 
 US and Canada. The table starts with the newest employer publication date.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
-| 2026-12-17 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-level Environmental Engineer](<https://jobs.smartrecruiters.com/AECOM2/744000167722458>) | Novi, MI, United States | USD 55,000 to 65,000/year |
-| 2026-12-16 | [Ramp](<https://jobs.ashbyhq.com/ramp>) | [Sales Development Representative \| New Grad](<https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88>) | New York, NY (HQ) / San Francisco, CA / Remote (US) / Miami, FL | USD 85,000 to 105,000/year · Hybrid work · Explicit graduate or early-career opening |
-| 2026-12-16 | [AbbVie](<https://careers.smartrecruiters.com/AbbVie>) | [Associate Scientist I - Biology](<https://jobs.smartrecruiters.com/AbbVie/3743990017498355>) | South San Francisco, CA, United States | USD 58,656 to 99,000/year |
-| 2026-12-16 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Junior CADD Technician](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017476716>) | New York City, NY, United States | Pay disclosed |
-| 2026-12-16 | [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Facilities Associate I](<https://jobs.smartrecruiters.com/Eurofins/744000167536959>) | Fremont, CA, United States | USD 31.25 to 36.06/hour |
-| 2026-12-16 | [Anduril Industries](<https://job-boards.greenhouse.io/andurilindustries>) | [2027 New Grad Product Manager](<https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007>) | Costa Mesa, California, United States / Washington, District of Columbia, United States | Explicit graduate or early-career opening |
+| 2026-12-18 | [AbbVie](<https://careers.smartrecruiters.com/AbbVie>) | [Associate Scientist I, Biologics Drug Product Development](<https://jobs.smartrecruiters.com/AbbVie/3743990017533496>) | South San Francisco, CA, United States | USD 58,656 to 99,000/year |
+| 2026-12-18 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-Level Electrical Engineering](<https://jobs.smartrecruiters.com/AECOM2/744000167898869>) | Chelmsford, MA, United States | USD 75,000 to 90,000/year |
+| 2026-12-18 | [Alarm.com](<https://job-boards.greenhouse.io/alarmcom>) | [Device Engineer I](<https://job-boards.greenhouse.io/alarmcom/jobs/8967389002>) | Tysons, Virginia | Pay disclosed |
+| 2026-12-18 | [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Facilities Associate I](<https://jobs.smartrecruiters.com/Eurofins/744000167971599>) | Fremont, CA, United States | USD 31.25 to 36.06/hour |
 
 [Download these picks as CSV](jobs.csv)
 
@@ -29,9 +27,9 @@ US and Canada. The table starts with the newest employer publication date.
 | [Business Analysis](https://github.com/Metix-AI-Lab/2026-Business-Analyst-New-Grad) | 0 |
 | [Management & Operations](https://github.com/Metix-AI-Lab/2026-Management-New-Grad) | 1 |
 | [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) | 3 |
-| [Creative & Design](https://github.com/Metix-AI-Lab/2026-Design-New-Grad) | 1 |
-| [Product Management](https://github.com/Metix-AI-Lab/2026-Product-Management-New-Grad) | 1 |
-| [Sales & Business Development](https://github.com/Metix-AI-Lab/2026-Sales-New-Grad) | 1 |
+| [Creative & Design](https://github.com/Metix-AI-Lab/2026-Design-New-Grad) | 0 |
+| [Product Management](https://github.com/Metix-AI-Lab/2026-Product-Management-New-Grad) | 0 |
+| [Sales & Business Development](https://github.com/Metix-AI-Lab/2026-Sales-New-Grad) | 0 |
 | [Accounting & Finance](https://github.com/Metix-AI-Lab/2026-Account-New-Grad) | 0 |
 | [Arts & Entertainment](https://github.com/Metix-AI-Lab/2026-Art-New-Grad) | 0 |
 | [Legal & Compliance](https://github.com/Metix-AI-Lab/2026-Legal-New-Grad) | 0 |
