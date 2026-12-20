@@ -4,7 +4,7 @@
 
 [All job lists](../README.md) · [Selection rules](../METHODOLOGY.md)
 
-**4 picks** · Employer publication dates **2026-12-17 to 2026-12-19 UTC** · Refreshed daily · Up to 8, one per employer.
+**4 picks** · Employer publication dates **2026-12-18 to 2026-12-20 UTC** · Refreshed daily · Up to 8, one per employer.
 
 US and Canada. The table starts with the newest employer publication date.
 
