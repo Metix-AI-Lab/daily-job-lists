@@ -4,15 +4,13 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**3 picks** · Employer publication dates **2026-12-18 to 2026-12-20 UTC** · Refreshed daily · Up to 3, one per employer.
+**1 pick** · Employer publication dates **2026-12-19 to 2026-12-21 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
 | 2026-12-19 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Census Field Intern](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550456>) | New York, NY, United States | Pay disclosed |
-| 2026-12-18 | [Verkada](<https://job-boards.greenhouse.io/verkada>) | [Product Design Mechanical Engineer (Summer Co-op)](<https://job-boards.greenhouse.io/verkada/jobs/5326620007>) | San Mateo, CA United States | USD 45/hour · Co-op placement |
-| 2026-12-18 | [Western Digital](<https://careers.smartrecruiters.com/WesternDigital>) | [Summer 2027 Intern - Signal Processing Engineer](<https://jobs.smartrecruiters.com/WesternDigital/744000167945329>) | Rochester, MN, United States | USD 30.67 to 40.89/hour |
 
 [Download these picks as CSV](jobs.csv)
 

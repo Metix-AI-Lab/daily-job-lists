@@ -4,13 +4,11 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**1 pick** · Employer publication dates **2026-12-18 to 2026-12-20 UTC** · Refreshed daily · Up to 3, one per employer.
+**0 picks** · Employer publication dates **2026-12-19 to 2026-12-21 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
-| --- | --- | --- | --- | --- |
-| 2026-12-18 | [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Facilities Associate I](<https://jobs.smartrecruiters.com/Eurofins/744000167971599>) | Fremont, CA, United States | USD 31.25 to 36.06/hour |
+No qualifying picks for these dates. Check back after the next daily refresh.
 
 [Download these picks as CSV](jobs.csv)
 

@@ -4,14 +4,13 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**2 picks** · Employer publication dates **2026-12-18 to 2026-12-20 UTC** · Refreshed daily · Up to 3, one per employer.
+**1 pick** · Employer publication dates **2026-12-19 to 2026-12-21 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
-| 2026-12-18 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Project Support Intern](<https://jobs.smartrecruiters.com/AECOM2/744000167898229>) | Austin, TX, United States | USD 16.05 to 25/hour |
-| 2026-12-18 | [Rubrik Job Board](<https://job-boards.greenhouse.io/rubrik>) | [Software Engineering Intern, Summer 2027](<https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334>) | Palo Alto, CA | Pay disclosed |
+| 2026-12-20 | [AbbVie](<https://careers.smartrecruiters.com/AbbVie>) | [2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate)](<https://jobs.smartrecruiters.com/AbbVie/3743990017553036>) | North Chicago, IL, United States | USD 21 to 37.8/hour |
 
 [Download these picks as CSV](jobs.csv)
 
