@@ -4,11 +4,13 @@
 
 [All job lists](../README.md) · [Selection rules](../METHODOLOGY.md)
 
-**0 picks** · Employer publication dates **2026-12-19 to 2026-12-21 UTC** · Refreshed daily · Up to 8, one per employer.
+**1 pick** · Employer publication dates **2026-12-20 to 2026-12-22 UTC** · Refreshed daily · Up to 8, one per employer.
 
 US and Canada. The table starts with the newest employer publication date.
 
-No qualifying picks for these dates. Check back after the next daily refresh.
+| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
+| --- | --- | --- | --- | --- |
+| 2026-12-21 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-Level Civil Engineer](<https://jobs.smartrecruiters.com/AECOM2/744000168317409>) | Columbia, SC, United States | USD 75,000 to 82,000/year |
 
 [Download these picks as CSV](jobs.csv)
 
@@ -21,7 +23,7 @@ No qualifying picks for these dates. Check back after the next daily refresh.
 | [Data Analysis & Science](https://github.com/Metix-AI-Lab/2026-Data-Analysis-New-Grad) | 0 |
 | [Business Analysis](https://github.com/Metix-AI-Lab/2026-Business-Analyst-New-Grad) | 0 |
 | [Management & Operations](https://github.com/Metix-AI-Lab/2026-Management-New-Grad) | 0 |
-| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) | 0 |
+| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) | 1 |
 | [Creative & Design](https://github.com/Metix-AI-Lab/2026-Design-New-Grad) | 0 |
 | [Product Management](https://github.com/Metix-AI-Lab/2026-Product-Management-New-Grad) | 0 |
 | [Sales & Business Development](https://github.com/Metix-AI-Lab/2026-Sales-New-Grad) | 0 |
