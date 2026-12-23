@@ -4,13 +4,15 @@
 
 [All job lists](../README.md) · [Selection rules](../METHODOLOGY.md)
 
-**1 pick** · Employer publication dates **2026-12-20 to 2026-12-22 UTC** · Refreshed daily · Up to 8, one per employer.
+**3 picks** · Employer publication dates **2026-12-21 to 2026-12-23 UTC** · Refreshed daily · Up to 8, one per employer.
 
 US and Canada. The table starts with the newest employer publication date.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
-| 2026-12-21 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-Level Civil Engineer](<https://jobs.smartrecruiters.com/AECOM2/744000168317409>) | Columbia, SC, United States | USD 75,000 to 82,000/year |
+| 2026-12-22 | [AbbVie](<https://careers.smartrecruiters.com/AbbVie>) | [Quality Associate I](<https://jobs.smartrecruiters.com/AbbVie/3743990017590287>) | Waco, TX, United States | USD 78,500 to 141,000/year |
+| 2026-12-22 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-Level Civil Engineer](<https://jobs.smartrecruiters.com/AECOM2/744000168534427>) | Houston, TX, United States | USD 60,132.23 to 82,681.81/year |
+| 2026-12-22 | [Affirm](<https://job-boards.greenhouse.io/affirm>) | [Software Engineer I](<https://job-boards.greenhouse.io/affirm/jobs/8234910003>) | Remote Canada | Remote work |
 
 [Download these picks as CSV](jobs.csv)
 
@@ -19,11 +21,11 @@ US and Canada. The table starts with the newest employer publication date.
 
 | Career field | Picks in field |
 | --- | --- |
-| [Software Engineering](https://github.com/Metix-AI-Lab/2026-Software-Engineer-New-Grad) | 0 |
+| [Software Engineering](https://github.com/Metix-AI-Lab/2026-Software-Engineer-New-Grad) | 1 |
 | [Data Analysis & Science](https://github.com/Metix-AI-Lab/2026-Data-Analysis-New-Grad) | 0 |
 | [Business Analysis](https://github.com/Metix-AI-Lab/2026-Business-Analyst-New-Grad) | 0 |
 | [Management & Operations](https://github.com/Metix-AI-Lab/2026-Management-New-Grad) | 0 |
-| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) | 1 |
+| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) | 2 |
 | [Creative & Design](https://github.com/Metix-AI-Lab/2026-Design-New-Grad) | 0 |
 | [Product Management](https://github.com/Metix-AI-Lab/2026-Product-Management-New-Grad) | 0 |
 | [Sales & Business Development](https://github.com/Metix-AI-Lab/2026-Sales-New-Grad) | 0 |

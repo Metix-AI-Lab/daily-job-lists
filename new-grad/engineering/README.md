@@ -4,13 +4,14 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**1 pick** · Employer publication dates **2026-12-20 to 2026-12-22 UTC** · Refreshed daily · Up to 3, one per employer.
+**2 picks** · Employer publication dates **2026-12-21 to 2026-12-23 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
-| 2026-12-21 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-Level Civil Engineer](<https://jobs.smartrecruiters.com/AECOM2/744000168317409>) | Columbia, SC, United States | USD 75,000 to 82,000/year |
+| 2026-12-22 | [AbbVie](<https://careers.smartrecruiters.com/AbbVie>) | [Quality Associate I](<https://jobs.smartrecruiters.com/AbbVie/3743990017590287>) | Waco, TX, United States | USD 78,500 to 141,000/year |
+| 2026-12-22 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-Level Civil Engineer](<https://jobs.smartrecruiters.com/AECOM2/744000168534427>) | Houston, TX, United States | USD 60,132.23 to 82,681.81/year |
 
 [Download these picks as CSV](jobs.csv)
 

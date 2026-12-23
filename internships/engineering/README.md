@@ -4,12 +4,13 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**1 pick** · Employer publication dates **2026-12-20 to 2026-12-22 UTC** · Refreshed daily · Up to 3, one per employer.
+**2 picks** · Employer publication dates **2026-12-21 to 2026-12-23 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
+| 2026-12-22 | [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Scientist](<https://jobs.smartrecruiters.com/Eurofins/744000168526655>) | San Diego, CA, United States | USD 64,000 to 67,000/year |
 | 2026-12-21 | [Verkada](<https://job-boards.greenhouse.io/verkada>) | [Hardware Engineer (Summer Co-Op 2027)](<https://job-boards.greenhouse.io/verkada/jobs/5331186007>) | San Mateo, CA United States | USD 45/hour · Co-op placement |
 
 [Download these picks as CSV](jobs.csv)
