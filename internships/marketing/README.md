@@ -4,11 +4,13 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**0 picks** · Employer publication dates **2026-12-21 to 2026-12-23 UTC** · Refreshed daily · Up to 3, one per employer.
+**1 pick** · Employer publication dates **2026-12-22 to 2026-12-24 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-No qualifying picks for these dates. Check back after the next daily refresh.
+| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
+| --- | --- | --- | --- | --- |
+| 2026-12-23 | [AbbVie](<https://careers.smartrecruiters.com/AbbVie>) | [2027 Commercial Leader Program Intern - Therapeutics (MBA)](<https://jobs.smartrecruiters.com/AbbVie/3743990017610436>) | Mettawa, IL, United States | USD 84,500 to 162,000/year |
 
 [Download these picks as CSV](jobs.csv)
 

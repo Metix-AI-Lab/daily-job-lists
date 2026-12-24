@@ -4,13 +4,13 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**1 pick** · Employer publication dates **2026-12-21 to 2026-12-23 UTC** · Refreshed daily · Up to 3, one per employer.
+**1 pick** · Employer publication dates **2026-12-22 to 2026-12-24 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
-| 2026-12-22 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [College Aide, Bureau of Immunization](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580126>) | Long Island City, NY, United States | Pay disclosed |
+| 2026-12-23 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [College Aide, Bureau of Veterinary and Pest Control Services](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017602836>) | New York, NY, United States | Pay disclosed |
 
 [Download these picks as CSV](jobs.csv)
 

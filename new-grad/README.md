@@ -4,15 +4,15 @@
 
 [All job lists](../README.md) · [Selection rules](../METHODOLOGY.md)
 
-**3 picks** · Employer publication dates **2026-12-21 to 2026-12-23 UTC** · Refreshed daily · Up to 8, one per employer.
+**3 picks** · Employer publication dates **2026-12-22 to 2026-12-24 UTC** · Refreshed daily · Up to 8, one per employer.
 
 US and Canada. The table starts with the newest employer publication date.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
-| 2026-12-22 | [AbbVie](<https://careers.smartrecruiters.com/AbbVie>) | [Quality Associate I](<https://jobs.smartrecruiters.com/AbbVie/3743990017590287>) | Waco, TX, United States | USD 78,500 to 141,000/year |
-| 2026-12-22 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-Level Civil Engineer](<https://jobs.smartrecruiters.com/AECOM2/744000168534427>) | Houston, TX, United States | USD 60,132.23 to 82,681.81/year |
-| 2026-12-22 | [Affirm](<https://job-boards.greenhouse.io/affirm>) | [Software Engineer I](<https://job-boards.greenhouse.io/affirm/jobs/8234910003>) | Remote Canada | Remote work |
+| 2026-12-24 | [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Scientist I - LC/MS- Environment Testing](<https://jobs.smartrecruiters.com/Eurofins/744000168847034>) | South Bend, IN, United States | USD 20.15 to 27/hour |
+| 2026-12-23 | [SGS](<https://careers.smartrecruiters.com/SGS>) | [Preparation Technician, Jr- Afternoon Shift](<https://jobs.smartrecruiters.com/SGS/744000168800168>) | Denver, CO, United States | USD 20 to 22/hour |
+| 2026-12-23 | [Databricks](<https://job-boards.greenhouse.io/databricks>) | [AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)](<https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002>) | New York City, New York / San Francisco, California | Explicit graduate or early-career opening |
 
 [Download these picks as CSV](jobs.csv)
 
@@ -21,11 +21,11 @@ US and Canada. The table starts with the newest employer publication date.
 
 | Career field | Picks in field |
 | --- | --- |
-| [Software Engineering](https://github.com/Metix-AI-Lab/2026-Software-Engineer-New-Grad) | 1 |
+| [Software Engineering](https://github.com/Metix-AI-Lab/2026-Software-Engineer-New-Grad) | 0 |
 | [Data Analysis & Science](https://github.com/Metix-AI-Lab/2026-Data-Analysis-New-Grad) | 0 |
 | [Business Analysis](https://github.com/Metix-AI-Lab/2026-Business-Analyst-New-Grad) | 0 |
 | [Management & Operations](https://github.com/Metix-AI-Lab/2026-Management-New-Grad) | 0 |
-| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) | 2 |
+| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) | 3 |
 | [Creative & Design](https://github.com/Metix-AI-Lab/2026-Design-New-Grad) | 0 |
 | [Product Management](https://github.com/Metix-AI-Lab/2026-Product-Management-New-Grad) | 0 |
 | [Sales & Business Development](https://github.com/Metix-AI-Lab/2026-Sales-New-Grad) | 0 |

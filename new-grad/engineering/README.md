@@ -4,14 +4,15 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**2 picks** · Employer publication dates **2026-12-21 to 2026-12-23 UTC** · Refreshed daily · Up to 3, one per employer.
+**3 picks** · Employer publication dates **2026-12-22 to 2026-12-24 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
-| 2026-12-22 | [AbbVie](<https://careers.smartrecruiters.com/AbbVie>) | [Quality Associate I](<https://jobs.smartrecruiters.com/AbbVie/3743990017590287>) | Waco, TX, United States | USD 78,500 to 141,000/year |
-| 2026-12-22 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-Level Civil Engineer](<https://jobs.smartrecruiters.com/AECOM2/744000168534427>) | Houston, TX, United States | USD 60,132.23 to 82,681.81/year |
+| 2026-12-24 | [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Scientist I - LC/MS- Environment Testing](<https://jobs.smartrecruiters.com/Eurofins/744000168847034>) | South Bend, IN, United States | USD 20.15 to 27/hour |
+| 2026-12-23 | [SGS](<https://careers.smartrecruiters.com/SGS>) | [Preparation Technician, Jr- Afternoon Shift](<https://jobs.smartrecruiters.com/SGS/744000168800168>) | Denver, CO, United States | USD 20 to 22/hour |
+| 2026-12-23 | [Databricks](<https://job-boards.greenhouse.io/databricks>) | [AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)](<https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002>) | New York City, New York / San Francisco, California | Explicit graduate or early-career opening |
 
 [Download these picks as CSV](jobs.csv)
 
