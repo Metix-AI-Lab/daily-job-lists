@@ -4,13 +4,11 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**1 pick** · Employer publication dates **2026-12-22 to 2026-12-24 UTC** · Refreshed daily · Up to 3, one per employer.
+**0 picks** · Employer publication dates **2026-12-23 to 2026-12-25 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
-| --- | --- | --- | --- | --- |
-| 2026-12-22 | [Western Digital](<https://careers.smartrecruiters.com/WesternDigital>) | [Summer 2027 Internship - Information Technology](<https://jobs.smartrecruiters.com/WesternDigital/744000168625309>) | San Jose, CA, United States | USD 26.25 to 35/hour |
+No qualifying picks for these dates. Check back after the next daily refresh.
 
 [Download these picks as CSV](jobs.csv)
 
