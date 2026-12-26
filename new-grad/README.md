@@ -4,7 +4,7 @@
 
 [All job lists](../README.md) · [Selection rules](../METHODOLOGY.md)
 
-**3 picks** · Employer publication dates **2026-12-23 to 2026-12-25 UTC** · Refreshed daily · Up to 8, one per employer.
+**2 picks** · Employer publication dates **2026-12-24 to 2026-12-26 UTC** · Refreshed daily · Up to 8, one per employer.
 
 US and Canada. The table starts with the newest employer publication date.
 
@@ -12,7 +12,6 @@ US and Canada. The table starts with the newest employer publication date.
 | --- | --- | --- | --- | --- |
 | 2026-12-24 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Junior CADD Technician](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619696>) | New York City, NY, United States | Pay disclosed |
 | 2026-12-24 | [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Scientist I - LC/MS- Environment Testing](<https://jobs.smartrecruiters.com/Eurofins/744000168847034>) | South Bend, IN, United States | USD 20.15 to 27/hour |
-| 2026-12-23 | [SGS](<https://careers.smartrecruiters.com/SGS>) | [Preparation Technician, Jr- Afternoon Shift](<https://jobs.smartrecruiters.com/SGS/744000168800168>) | Denver, CO, United States | USD 20 to 22/hour |
 
 [Download these picks as CSV](jobs.csv)
 
@@ -25,7 +24,7 @@ US and Canada. The table starts with the newest employer publication date.
 | [Data Analysis & Science](https://github.com/Metix-AI-Lab/2026-Data-Analysis-New-Grad) | 0 |
 | [Business Analysis](https://github.com/Metix-AI-Lab/2026-Business-Analyst-New-Grad) | 0 |
 | [Management & Operations](https://github.com/Metix-AI-Lab/2026-Management-New-Grad) | 0 |
-| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) | 3 |
+| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) | 2 |
 | [Creative & Design](https://github.com/Metix-AI-Lab/2026-Design-New-Grad) | 0 |
 | [Product Management](https://github.com/Metix-AI-Lab/2026-Product-Management-New-Grad) | 0 |
 | [Sales & Business Development](https://github.com/Metix-AI-Lab/2026-Sales-New-Grad) | 0 |
