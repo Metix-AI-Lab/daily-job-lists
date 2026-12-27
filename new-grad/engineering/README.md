@@ -4,14 +4,11 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**2 picks** · Employer publication dates **2026-12-24 to 2026-12-26 UTC** · Refreshed daily · Up to 3, one per employer.
+**0 picks** · Employer publication dates **2026-12-25 to 2026-12-27 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
-| --- | --- | --- | --- | --- |
-| 2026-12-24 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Junior CADD Technician](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619696>) | New York City, NY, United States | Pay disclosed |
-| 2026-12-24 | [Eurofins](<https://careers.smartrecruiters.com/Eurofins>) | [Scientist I - LC/MS- Environment Testing](<https://jobs.smartrecruiters.com/Eurofins/744000168847034>) | South Bend, IN, United States | USD 20.15 to 27/hour |
+No qualifying picks for these dates. Check back after the next daily refresh.
 
 [Download these picks as CSV](jobs.csv)
 

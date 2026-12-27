@@ -4,7 +4,7 @@
 
 [All job lists](../README.md) · [Selection rules](../METHODOLOGY.md)
 
-**1 pick** · Employer publication dates **2026-12-24 to 2026-12-26 UTC** · Refreshed daily · Up to 8, one per employer.
+**1 pick** · Employer publication dates **2026-12-25 to 2026-12-27 UTC** · Refreshed daily · Up to 8, one per employer.
 
 US and Canada. The table starts with the newest employer publication date.
 
@@ -30,7 +30,7 @@ US and Canada. The table starts with the newest employer publication date.
 | [Accounting & Finance](https://github.com/Metix-AI-Lab/2026-Account-Internship) | 1 |
 | [Arts & Entertainment](https://github.com/Metix-AI-Lab/2026-Art-Internship) | 0 |
 | [Legal & Compliance](https://github.com/Metix-AI-Lab/2026-Legal-Internship) | 0 |
-| [Human Resources](https://github.com/Metix-AI-Lab/2026-HR-Internship) | 1 |
+| [Human Resources](https://github.com/Metix-AI-Lab/2026-HR-Internship) | 0 |
 | [Public Sector & Government](https://github.com/Metix-AI-Lab/2026-Public-Sector-Internship) | 1 |
 | [Education & Training](https://github.com/Metix-AI-Lab/2026-Education-Internship) | 0 |
 | [Customer Service & Support](https://github.com/Metix-AI-Lab/2026-Support-Internship) | 0 |
