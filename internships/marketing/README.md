@@ -4,11 +4,14 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**0 picks** · Employer publication dates **2026-12-26 to 2026-12-28 UTC** · Refreshed daily · Up to 3, one per employer.
+**2 picks** · Employer publication dates **2026-12-27 to 2026-12-29 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-No qualifying picks for these dates. Check back after the next daily refresh.
+| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
+| --- | --- | --- | --- | --- |
+| 2026-12-28 | [Dropbox](<https://job-boards.greenhouse.io/dropbox>) | [Global Marketing Campaigns Intern (Summer 2027)](<https://jobs.dropbox.com/listing/8509807?gh_jid=8509807>) | Remote - US: All locations | Pay disclosed · Remote work |
+| 2026-12-28 | [Formlabs](<https://job-boards.greenhouse.io/formlabs>) | [Social Media Producer Intern (Summer 2027)](<https://careers.formlabs.com/job/8517789/apply/?gh_jid=8517789>) | Somerville, MA | USD 1,125 to 1,450/week |
 
 [Download these picks as CSV](jobs.csv)
 

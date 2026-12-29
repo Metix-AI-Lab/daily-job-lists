@@ -4,11 +4,14 @@
 
 [All job lists](../README.md) · [Selection rules](../METHODOLOGY.md)
 
-**0 picks** · Employer publication dates **2026-12-26 to 2026-12-28 UTC** · Refreshed daily · Up to 8, one per employer.
+**2 picks** · Employer publication dates **2026-12-27 to 2026-12-29 UTC** · Refreshed daily · Up to 8, one per employer.
 
 US and Canada. The table starts with the newest employer publication date.
 
-No qualifying picks for these dates. Check back after the next daily refresh.
+| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
+| --- | --- | --- | --- | --- |
+| 2026-12-28 | [Dropbox](<https://job-boards.greenhouse.io/dropbox>) | [Global Marketing Campaigns Intern (Summer 2027)](<https://jobs.dropbox.com/listing/8509807?gh_jid=8509807>) | Remote - US: All locations | Pay disclosed · Remote work |
+| 2026-12-28 | [Formlabs](<https://job-boards.greenhouse.io/formlabs>) | [Social Media Producer Intern (Summer 2027)](<https://careers.formlabs.com/job/8517789/apply/?gh_jid=8517789>) | Somerville, MA | USD 1,125 to 1,450/week |
 
 [Download these picks as CSV](jobs.csv)
 
@@ -32,7 +35,7 @@ No qualifying picks for these dates. Check back after the next daily refresh.
 | [Public Sector & Government](https://github.com/Metix-AI-Lab/2026-Public-Sector-Internship) | 0 |
 | [Education & Training](https://github.com/Metix-AI-Lab/2026-Education-Internship) | 0 |
 | [Customer Service & Support](https://github.com/Metix-AI-Lab/2026-Support-Internship) | 0 |
-| [Marketing & Communications](https://github.com/Metix-AI-Lab/2026-Marketing-Internship) | 0 |
+| [Marketing & Communications](https://github.com/Metix-AI-Lab/2026-Marketing-Internship) | 2 |
 | [Consulting](https://github.com/Metix-AI-Lab/2026-Consultant-Internship) | 0 |
 
 </details>
