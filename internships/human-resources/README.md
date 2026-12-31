@@ -4,11 +4,13 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**0 picks** · Employer publication dates **2026-12-28 to 2026-12-30 UTC** · Refreshed daily · Up to 3, one per employer.
+**1 pick** · Employer publication dates **2026-12-29 to 2026-12-31 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-No qualifying picks for these dates. Check back after the next daily refresh.
+| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
+| --- | --- | --- | --- | --- |
+| 2026-12-30 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [COLLEGE AIDE - Learning &amp; Development](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662366>) | New York, NY, United States | Pay disclosed |
 
 [Download these picks as CSV](jobs.csv)
 

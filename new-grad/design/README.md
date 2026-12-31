@@ -4,11 +4,14 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**0 picks** · Employer publication dates **2026-12-28 to 2026-12-30 UTC** · Refreshed daily · Up to 3, one per employer.
+**2 picks** · Employer publication dates **2026-12-29 to 2026-12-31 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-No qualifying picks for these dates. Check back after the next daily refresh.
+| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
+| --- | --- | --- | --- | --- |
+| 2026-12-30 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-Level Roadway Design Engineer - Hiring Event with AECOM - Coral Gables, FL](<https://jobs.smartrecruiters.com/AECOM2/744000169430219>) | Tampa, FL, United States | USD 61,000 to 82,000/year |
+| 2026-12-30 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [ASSISTANT DESIGN ENGINEER 1](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017661556>) | Queens, NY, United States | Pay disclosed |
 
 [Download these picks as CSV](jobs.csv)
 

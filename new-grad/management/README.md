@@ -4,11 +4,13 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**0 picks** · Employer publication dates **2026-12-28 to 2026-12-30 UTC** · Refreshed daily · Up to 3, one per employer.
+**1 pick** · Employer publication dates **2026-12-29 to 2026-12-31 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-No qualifying picks for these dates. Check back after the next daily refresh.
+| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
+| --- | --- | --- | --- | --- |
+| 2026-12-30 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-Level Transportation Planner - Hiring Event with AECOM – Coral Gables, FL](<https://jobs.smartrecruiters.com/AECOM2/744000169432279>) | Tampa, FL, United States | USD 25.7 to 35.33/hour |
 
 [Download these picks as CSV](jobs.csv)
 
