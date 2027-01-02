@@ -4,13 +4,11 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**1 pick** · Employer publication dates **2026-12-30 to 2027-01-01 UTC** · Refreshed daily · Up to 3, one per employer.
+**0 picks** · Employer publication dates **2026-12-31 to 2027-01-02 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
-| --- | --- | --- | --- | --- |
-| 2026-12-30 | [SGS](<https://careers.smartrecruiters.com/SGS>) | [Laboratory Technician, Jr](<https://jobs.smartrecruiters.com/SGS/744000169415199>) | Fruitland, NM, United States | USD 19 to 21/hour |
+No qualifying picks for these dates. Check back after the next daily refresh.
 
 [Download these picks as CSV](jobs.csv)
 

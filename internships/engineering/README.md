@@ -4,13 +4,13 @@
 
 [All job lists](../../README.md) · [Browse this career stage](../README.md) · [Selection rules](../../METHODOLOGY.md)
 
-**1 pick** · Employer publication dates **2026-12-30 to 2027-01-01 UTC** · Refreshed daily · Up to 3, one per employer.
+**1 pick** · Employer publication dates **2026-12-31 to 2027-01-02 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
-| 2026-12-30 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Engineering Intern III](<https://jobs.smartrecruiters.com/AECOM2/744000169355199>) | Honolulu, HI, United States | USD 23 to 30/hour |
+| 2027-01-01 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Census Field Intern - PAR](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682836>) | New York, NY, United States | Pay disclosed |
 
 [Download these picks as CSV](jobs.csv)
 

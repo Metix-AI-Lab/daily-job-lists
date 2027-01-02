@@ -4,15 +4,13 @@
 
 [All job lists](../README.md) · [Selection rules](../METHODOLOGY.md)
 
-**3 picks** · Employer publication dates **2026-12-30 to 2027-01-01 UTC** · Refreshed daily · Up to 8, one per employer.
+**1 pick** · Employer publication dates **2026-12-31 to 2027-01-02 UTC** · Refreshed daily · Up to 8, one per employer.
 
 US and Canada. The table starts with the newest employer publication date.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
-| 2026-12-30 | [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Entry-Level Roadway Design Engineer - Hiring Event with AECOM - Coral Gables, FL](<https://jobs.smartrecruiters.com/AECOM2/744000169430219>) | Tampa, FL, United States | USD 61,000 to 82,000/year |
-| 2026-12-30 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [ASSISTANT DESIGN ENGINEER 1](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017661556>) | Queens, NY, United States | Pay disclosed |
-| 2026-12-30 | [SGS](<https://careers.smartrecruiters.com/SGS>) | [Laboratory Technician, Jr](<https://jobs.smartrecruiters.com/SGS/744000169415199>) | Fruitland, NM, United States | USD 19 to 21/hour |
+| 2027-01-01 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [ASSISTANT DESIGN ENGINEER 1](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682886>) | Queens, NY, United States | Pay disclosed |
 
 [Download these picks as CSV](jobs.csv)
 
@@ -24,9 +22,9 @@ US and Canada. The table starts with the newest employer publication date.
 | [Software Engineering](https://github.com/Metix-AI-Lab/2026-Software-Engineer-New-Grad) | 0 |
 | [Data Analysis & Science](https://github.com/Metix-AI-Lab/2026-Data-Analysis-New-Grad) | 0 |
 | [Business Analysis](https://github.com/Metix-AI-Lab/2026-Business-Analyst-New-Grad) | 0 |
-| [Management & Operations](https://github.com/Metix-AI-Lab/2026-Management-New-Grad) | 1 |
-| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) | 1 |
-| [Creative & Design](https://github.com/Metix-AI-Lab/2026-Design-New-Grad) | 2 |
+| [Management & Operations](https://github.com/Metix-AI-Lab/2026-Management-New-Grad) | 0 |
+| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineering-New-Grad) | 0 |
+| [Creative & Design](https://github.com/Metix-AI-Lab/2026-Design-New-Grad) | 1 |
 | [Product Management](https://github.com/Metix-AI-Lab/2026-Product-Management-New-Grad) | 0 |
 | [Sales & Business Development](https://github.com/Metix-AI-Lab/2026-Sales-New-Grad) | 0 |
 | [Accounting & Finance](https://github.com/Metix-AI-Lab/2026-Account-New-Grad) | 0 |
